@@ -1,3 +1,4 @@
+"use client"
 import type { menu } from "@/data/menu";
 import { MegaMenu } from "./MegaMenu";
 import { SearchBox } from "./SearchBox";
@@ -14,6 +15,7 @@ export default function NavBar({ menuItems }: NavBarProps) {
   const reloadShoppingCount = () => {
     setReloadKey(prev => prev + 1);
   };
+  
   useEffect(() => {
     window.addEventListener("focus", reloadShoppingCount);
     return () => {
@@ -26,9 +28,9 @@ export default function NavBar({ menuItems }: NavBarProps) {
         <Logo/>
         <MegaMenu menuItems={menuItems} />
         <SearchBox className="flex-1 w-full"/>
-        <span id="cart-account" className="inline-flex"> <AppIcon name="mdi:account" /></span>
-        <span id="cart-wish" className="inline-flex relative"> <AppIcon name="lucide:heart" /> <ShoppingCount key={`wishlist-${reloadKey}`}  type="wishlist" /> </span>
-        <span id="cart-icon" className="inline-flex relative"> <AppIcon name="lucide:shopping-bag" /> <ShoppingCount key={`cart-${reloadKey}`}  type="cart" />  </span>
+        <span id="cart-account" className="inline-flex cursor-pointer"> <AppIcon name="mdi:account" /></span>
+        <span id="cart-wish" className="inline-flex relative cursor-pointer" > <AppIcon name="lucide:heart" /> <ShoppingCount key={`wishlist-${reloadKey}`}  type="wishlist" /> </span>
+        <span id="cart-icon" className="inline-flex relative cursor-pointer" onClick={() => { window.dispatchEvent(new Event("cart-open")); }}> <AppIcon name="lucide:shopping-bag" /> <ShoppingCount key={`cart-${reloadKey}`}  type="cart" />  </span>
       </div>
     </div>
   );

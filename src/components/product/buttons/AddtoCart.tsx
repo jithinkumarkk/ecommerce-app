@@ -3,13 +3,24 @@
 import AppIcon from "@/components/ui/AppIcon";
 import { animateFlyToTarget } from "@/utils/flyAnimations"; 
 import { getStorage, setStorage } from "@/utils/storage"; 
-import type { cartItem } from "@/data/cartItem";
+import type { productItem } from "@/data/products";
 import { showTooltip } from "@/components/ui/ToolTip";
+
+/* combine productItem and the additional cart properties into a single cartItem type 
+   using the TypeScript intersection operator (&). */
+
+type cartItem = productItem & {
+  size: string;
+  quantity: number;
+};
+
 type productProps = {
   product: cartItem;
   sizeElementId?: string;
   quantityElementId?: string;
 };
+
+
 export function AddTocart({ product,sizeElementId,  quantityElementId }: productProps) {
   
    
@@ -27,7 +38,17 @@ export function AddTocart({ product,sizeElementId,  quantityElementId }: product
       return;
     }
     const cart = await getStorage<cartItem[]>("cart", []);
-    cart.push(product); 
+    const existingItem = cart.find(
+      item => item.id === product.id && item.size === product.size
+    );
+    if (existingItem) {
+      existingItem.quantity += product.quantity;
+    } else {
+        cart.push(product);
+    }
+    
+    
+    
     await setStorage("cart", cart);
     animateFlyToTarget("product-image", "cart-icon");
   };
