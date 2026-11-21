@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { ViewTransition } from "react"
 import { productItem } from "@/data/products"
+import { Price } from "@/components/ui/Price"
 
 type ProductCardProps={
     product: productItem
@@ -16,7 +17,7 @@ export  default function ProductCard({product}: ProductCardProps){
                 <div className="p-3">
                     <h3 className="font-bold">{product.brand}</h3>
                     <p className="text-sm text-gray-500">{product.name}</p>
-                    <span className="font-semibold">₹{product.price}</span>
+                    <span className="font-semibold"> <Price amount={product.price}/></span>
                 </div>
         </div>
         </Link> 

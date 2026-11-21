@@ -483,18 +483,14 @@ export const navBarMenus: menu[] = [
 ];
 
 export const topBarMenus: menu[] = [
+ 
   {
     menu_Id: 1,
-    menu_Name: 'SignIn',
-    menu_HasSubmenu: false,
-  },
-  {
-    menu_Id: 2,
     menu_Name: 'Faq',
     menu_HasSubmenu: false
   },
   {
-    menu_Id: 3,
+    menu_Id: 2,
     menu_Name: 'Currency',
     menu_HasSubmenu: true,
     subMenu: [
@@ -516,6 +512,11 @@ export const topBarMenus: menu[] = [
         subMenu_Name: "EUR"
       },
     ],
+  },
+  {
+    menu_Id: 3,
+    menu_Name: 'SignIn',
+    menu_HasSubmenu: false,
   },
 
 ]

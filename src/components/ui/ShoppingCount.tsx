@@ -39,7 +39,7 @@ export default function ShoppingCount({  type }: ShoppingCountProps) {
   if (count === 0) return null;
 
   return (
-    <span className="absolute -right-2 -top-2 flex min-w-5 h-5 items-center justify-center rounded-full bg-red-600 px-1 text-xs text-white">
+    <span className="absolute -right-2.5 -top-2 flex min-w-5 h-5 items-center justify-center rounded-full bg-red-600 px-1 text-xs text-white">
       {count}
     </span>
   );

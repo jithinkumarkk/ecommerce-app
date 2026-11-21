@@ -3,9 +3,9 @@ import { CartDrawer } from "@/components/cart/CartDrawer";
 export default function StoreLayout({ children,}: { children: React.ReactNode; }) {
   return (
     <>
-      <Header />
+      <Header key="Header" />
       <main>{children}</main>
-      <CartDrawer/>
+      <CartDrawer  key="CartDrawer"/>
     </>
   );
 }
