@@ -261,6 +261,21 @@ transition: all 0.3s ease-out;
 }
 
 
+
+.animate-icon-translate .animated-icon { 
+  transition: transform 250ms ease;
+}
+
+.animate-icon-translate:hover .animated-icon {
+  transform: translateX(5px);
+}
+
+.animate-icon-translate:active .animated-icon {
+  transform: translateX(2px);
+}
+
+
+
 .tooltip-arrow {
   @apply absolute left-1/2 -bottom-1 w-2 h-2;
   background-color: inherit;
@@ -282,3 +297,4 @@ transition: all 0.3s ease-out;
     opacity: 0.4;
   }
 }
+ 

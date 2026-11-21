@@ -4,7 +4,7 @@ import { Suspense, useEffect, useRef, useState } from "react";
 import AppIcon from "../ui/AppIcon";
 import { getStorage } from "@/utils/storage";
 import type { productItem } from "@/data/products";
-
+ 
 type storedCartItem = {
     product: productItem;
     size: string;
@@ -47,6 +47,7 @@ export function CartDrawer() {
       if (dialogRef.current && !dialogRef.current.open) {
         dialogRef.current.showModal();
       }
+      
     };
 
     window.addEventListener("cart-open", openDrawer);
@@ -61,18 +62,25 @@ export function CartDrawer() {
   }, []);
 
   const closeDrawer = () => {
-    dialogRef.current?.close();
+    const dialog = dialogRef.current; 
+    if (!dialog?.open || dialog.classList.contains("!translate-x-full")) return; 
+    dialog.classList.add("!translate-x-full"); 
+    setTimeout(() => {
+        dialog.close();
+        dialog.classList.remove("!translate-x-full");
+    }, 300);
   };
 
  
   const itemsCount = cart.reduce( (total, item) => total + item.quantity, 0 );
   const subtotal   = cart.reduce( (total, item) => total + item.price * item.quantity, 0 );
   
+  
   return (
     <dialog
       ref={dialogRef}
       aria-labelledby="cart-drawer-title"
-      className="cart-drawer fixed inset-y-0 right-0 left-auto m-0 h-dvh max-h-none w-full max-w-115 overflow-hidden bg-white p-0 shadow-2xl backdrop:bg-black/50"
+      className=" cart-drawer fixed inset-y-0 right-0 left-auto m-0 h-dvh max-h-none w-full max-w-115 overflow-hidden bg-white p-0 shadow-2xl backdrop:bg-black/50 translate-x-full open:translate-x-0 starting:open:translate-x-full [transition:translate_300ms_ease-in-out,display_300ms_allow-discrete,overlay_300ms_allow-discrete]"
       onClick={(e) => { if (e.target === e.currentTarget) {   closeDrawer();   } }}  >
       <Suspense fallback="<div>Loading...</div>">  
       <div className="flex h-full flex-col">
@@ -222,10 +230,10 @@ export function CartDrawer() {
 
             <button
               type="button"
-              className="flex w-full cursor-pointer items-center justify-center gap-2 bg-black p-4 font-semibold text-white transition-colors hover:bg-gray-800"
+              className=" animate-press animate-icon-translate flex w-full cursor-pointer items-center justify-center gap-2 bg-black p-4 font-semibold text-white transition-colors hover:bg-gray-800"
             >
               PROCEED TO CHECKOUT
-              <AppIcon name="lucide:arrow-right" />
+              <AppIcon name="lucide:arrow-right" className="h-5 w-5 animated-icon"  />
             </button>
 
             {/* Continue Shopping */}
