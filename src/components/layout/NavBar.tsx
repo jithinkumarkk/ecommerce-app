@@ -6,6 +6,7 @@ import { Logo } from "./logo";
 import AppIcon from "../ui/AppIcon";
 import ShoppingCount from "@/components/ui/ShoppingCount"; 
 import { useMenu } from "@/context/MenuContext";
+import Link from "next/link";
  
 export default function NavBar() {
   const { navBarMenuItems } = useMenu();
@@ -13,7 +14,7 @@ export default function NavBar() {
   return (
     <div className="NavBar">
       <div className="relative flex flex-row w-11/12 px-5 mr-auto ml-auto gap-[30] justify-between items-center">
-        <Logo/>
+        <Link href={"/"}><Logo/></Link>
         <MegaMenu menuItems={navBarMenuItems} />
         <SearchBox className="flex-1 w-full"/>
         <span id="cart-account"className={iconAnimation}> <AppIcon name="boxicons:user" /><small>Account</small></span> 

@@ -214,7 +214,9 @@ transition: all 0.3s ease-out;
 .animate-press {
   transition: transform 200ms ease;
 }
-
+.animate-press:hover{
+  cursor: pointer;
+}
 .animate-press:active {
   transform: scale(0.95);
 }

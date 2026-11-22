@@ -16,7 +16,6 @@ export type productItem = {
 
   sizes: {
     name: string;
-    sku: string;
     stock: number;
   }[];
 
@@ -83,32 +82,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0001-XS",
         "stock": 16
       },
       {
         "name": "S",
-        "sku": "SKU-0001-S",
         "stock": 11
       },
       {
         "name": "M",
-        "sku": "SKU-0001-M",
         "stock": 4
       },
       {
         "name": "L",
-        "sku": "SKU-0001-L",
         "stock": 12
       },
       {
         "name": "XL",
-        "sku": "SKU-0001-XL",
         "stock": 0
       },
       {
         "name": "XXL",
-        "sku": "SKU-0001-XXL",
         "stock": 11
       }
     ],
@@ -177,32 +170,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0002-XS",
         "stock": 14
       },
       {
         "name": "S",
-        "sku": "SKU-0002-S",
         "stock": 19
       },
       {
         "name": "M",
-        "sku": "SKU-0002-M",
         "stock": 7
       },
       {
         "name": "L",
-        "sku": "SKU-0002-L",
         "stock": 17
       },
       {
         "name": "XL",
-        "sku": "SKU-0002-XL",
         "stock": 0
       },
       {
         "name": "XXL",
-        "sku": "SKU-0002-XXL",
         "stock": 19
       }
     ],
@@ -271,32 +258,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0003-XS",
         "stock": 11
       },
       {
         "name": "S",
-        "sku": "SKU-0003-S",
         "stock": 5
       },
       {
         "name": "M",
-        "sku": "SKU-0003-M",
         "stock": 10
       },
       {
         "name": "L",
-        "sku": "SKU-0003-L",
         "stock": 6
       },
       {
         "name": "XL",
-        "sku": "SKU-0003-XL",
         "stock": 1
       },
       {
         "name": "XXL",
-        "sku": "SKU-0003-XXL",
         "stock": 18
       }
     ],
@@ -365,32 +346,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0004-XS",
         "stock": 10
       },
       {
         "name": "S",
-        "sku": "SKU-0004-S",
         "stock": 12
       },
       {
         "name": "M",
-        "sku": "SKU-0004-M",
         "stock": 2
       },
       {
         "name": "L",
-        "sku": "SKU-0004-L",
         "stock": 0
       },
       {
         "name": "XL",
-        "sku": "SKU-0004-XL",
         "stock": 1
       },
       {
         "name": "XXL",
-        "sku": "SKU-0004-XXL",
         "stock": 16
       }
     ],
@@ -459,32 +434,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0005-XS",
         "stock": 13
       },
       {
         "name": "S",
-        "sku": "SKU-0005-S",
         "stock": 14
       },
       {
         "name": "M",
-        "sku": "SKU-0005-M",
         "stock": 3
       },
       {
         "name": "L",
-        "sku": "SKU-0005-L",
         "stock": 13
       },
       {
         "name": "XL",
-        "sku": "SKU-0005-XL",
         "stock": 4
       },
       {
         "name": "XXL",
-        "sku": "SKU-0005-XXL",
         "stock": 17
       }
     ],
@@ -552,32 +521,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0006-XS",
         "stock": 17
       },
       {
         "name": "S",
-        "sku": "SKU-0006-S",
         "stock": 5
       },
       {
         "name": "M",
-        "sku": "SKU-0006-M",
         "stock": 1
       },
       {
         "name": "L",
-        "sku": "SKU-0006-L",
         "stock": 17
       },
       {
         "name": "XL",
-        "sku": "SKU-0006-XL",
         "stock": 5
       },
       {
         "name": "XXL",
-        "sku": "SKU-0006-XXL",
         "stock": 16
       }
     ],
@@ -645,32 +608,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0007-XS",
         "stock": 13
       },
       {
         "name": "S",
-        "sku": "SKU-0007-S",
         "stock": 19
       },
       {
         "name": "M",
-        "sku": "SKU-0007-M",
         "stock": 15
       },
       {
         "name": "L",
-        "sku": "SKU-0007-L",
         "stock": 15
       },
       {
         "name": "XL",
-        "sku": "SKU-0007-XL",
         "stock": 19
       },
       {
         "name": "XXL",
-        "sku": "SKU-0007-XXL",
         "stock": 12
       }
     ],
@@ -739,32 +696,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0008-XS",
         "stock": 8
       },
       {
         "name": "S",
-        "sku": "SKU-0008-S",
         "stock": 13
       },
       {
         "name": "M",
-        "sku": "SKU-0008-M",
         "stock": 18
       },
       {
         "name": "L",
-        "sku": "SKU-0008-L",
         "stock": 2
       },
       {
         "name": "XL",
-        "sku": "SKU-0008-XL",
         "stock": 7
       },
       {
         "name": "XXL",
-        "sku": "SKU-0008-XXL",
         "stock": 12
       }
     ],
@@ -833,32 +784,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0009-XS",
         "stock": 9
       },
       {
         "name": "S",
-        "sku": "SKU-0009-S",
         "stock": 14
       },
       {
         "name": "M",
-        "sku": "SKU-0009-M",
         "stock": 19
       },
       {
         "name": "L",
-        "sku": "SKU-0009-L",
         "stock": 3
       },
       {
         "name": "XL",
-        "sku": "SKU-0009-XL",
         "stock": 8
       },
       {
         "name": "XXL",
-        "sku": "SKU-0009-XXL",
         "stock": 13
       }
     ],
@@ -927,32 +872,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0010-XS",
         "stock": 10
       },
       {
         "name": "S",
-        "sku": "SKU-0010-S",
         "stock": 15
       },
       {
         "name": "M",
-        "sku": "SKU-0010-M",
         "stock": 20
       },
       {
         "name": "L",
-        "sku": "SKU-0010-L",
         "stock": 4
       },
       {
         "name": "XL",
-        "sku": "SKU-0010-XL",
         "stock": 9
       },
       {
         "name": "XXL",
-        "sku": "SKU-0010-XXL",
         "stock": 14
       }
     ],
@@ -1021,32 +960,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0011-XS",
         "stock": 11
       },
       {
         "name": "S",
-        "sku": "SKU-0011-S",
         "stock": 16
       },
       {
         "name": "M",
-        "sku": "SKU-0011-M",
         "stock": 0
       },
       {
         "name": "L",
-        "sku": "SKU-0011-L",
         "stock": 5
       },
       {
         "name": "XL",
-        "sku": "SKU-0011-XL",
         "stock": 10
       },
       {
         "name": "XXL",
-        "sku": "SKU-0011-XXL",
         "stock": 15
       }
     ],
@@ -1115,32 +1048,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0012-XS",
         "stock": 12
       },
       {
         "name": "S",
-        "sku": "SKU-0012-S",
         "stock": 17
       },
       {
         "name": "M",
-        "sku": "SKU-0012-M",
         "stock": 1
       },
       {
         "name": "L",
-        "sku": "SKU-0012-L",
         "stock": 6
       },
       {
         "name": "XL",
-        "sku": "SKU-0012-XL",
         "stock": 11
       },
       {
         "name": "XXL",
-        "sku": "SKU-0012-XXL",
         "stock": 16
       }
     ],
@@ -1208,32 +1135,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0013-XS",
         "stock": 13
       },
       {
         "name": "S",
-        "sku": "SKU-0013-S",
         "stock": 18
       },
       {
         "name": "M",
-        "sku": "SKU-0013-M",
         "stock": 2
       },
       {
         "name": "L",
-        "sku": "SKU-0013-L",
         "stock": 7
       },
       {
         "name": "XL",
-        "sku": "SKU-0013-XL",
         "stock": 12
       },
       {
         "name": "XXL",
-        "sku": "SKU-0013-XXL",
         "stock": 17
       }
     ],
@@ -1301,32 +1222,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0014-XS",
         "stock": 14
       },
       {
         "name": "S",
-        "sku": "SKU-0014-S",
         "stock": 19
       },
       {
         "name": "M",
-        "sku": "SKU-0014-M",
         "stock": 3
       },
       {
         "name": "L",
-        "sku": "SKU-0014-L",
         "stock": 8
       },
       {
         "name": "XL",
-        "sku": "SKU-0014-XL",
         "stock": 13
       },
       {
         "name": "XXL",
-        "sku": "SKU-0014-XXL",
         "stock": 18
       }
     ],
@@ -1395,32 +1310,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0015-XS",
         "stock": 15
       },
       {
         "name": "S",
-        "sku": "SKU-0015-S",
         "stock": 20
       },
       {
         "name": "M",
-        "sku": "SKU-0015-M",
         "stock": 4
       },
       {
         "name": "L",
-        "sku": "SKU-0015-L",
         "stock": 9
       },
       {
         "name": "XL",
-        "sku": "SKU-0015-XL",
         "stock": 14
       },
       {
         "name": "XXL",
-        "sku": "SKU-0015-XXL",
         "stock": 19
       }
     ],
@@ -1489,32 +1398,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0016-XS",
         "stock": 16
       },
       {
         "name": "S",
-        "sku": "SKU-0016-S",
         "stock": 0
       },
       {
         "name": "M",
-        "sku": "SKU-0016-M",
         "stock": 5
       },
       {
         "name": "L",
-        "sku": "SKU-0016-L",
         "stock": 10
       },
       {
         "name": "XL",
-        "sku": "SKU-0016-XL",
         "stock": 15
       },
       {
         "name": "XXL",
-        "sku": "SKU-0016-XXL",
         "stock": 20
       }
     ],
@@ -1583,32 +1486,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0017-XS",
         "stock": 17
       },
       {
         "name": "S",
-        "sku": "SKU-0017-S",
         "stock": 1
       },
       {
         "name": "M",
-        "sku": "SKU-0017-M",
         "stock": 6
       },
       {
         "name": "L",
-        "sku": "SKU-0017-L",
         "stock": 11
       },
       {
         "name": "XL",
-        "sku": "SKU-0017-XL",
         "stock": 16
       },
       {
         "name": "XXL",
-        "sku": "SKU-0017-XXL",
         "stock": 0
       }
     ],
@@ -1677,32 +1574,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0018-XS",
         "stock": 18
       },
       {
         "name": "S",
-        "sku": "SKU-0018-S",
         "stock": 2
       },
       {
         "name": "M",
-        "sku": "SKU-0018-M",
         "stock": 7
       },
       {
         "name": "L",
-        "sku": "SKU-0018-L",
         "stock": 12
       },
       {
         "name": "XL",
-        "sku": "SKU-0018-XL",
         "stock": 17
       },
       {
         "name": "XXL",
-        "sku": "SKU-0018-XXL",
         "stock": 1
       }
     ],
@@ -1771,32 +1662,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0019-XS",
         "stock": 19
       },
       {
         "name": "S",
-        "sku": "SKU-0019-S",
         "stock": 3
       },
       {
         "name": "M",
-        "sku": "SKU-0019-M",
         "stock": 8
       },
       {
         "name": "L",
-        "sku": "SKU-0019-L",
         "stock": 13
       },
       {
         "name": "XL",
-        "sku": "SKU-0019-XL",
         "stock": 18
       },
       {
         "name": "XXL",
-        "sku": "SKU-0019-XXL",
         "stock": 2
       }
     ],
@@ -1864,32 +1749,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0020-XS",
         "stock": 20
       },
       {
         "name": "S",
-        "sku": "SKU-0020-S",
         "stock": 4
       },
       {
         "name": "M",
-        "sku": "SKU-0020-M",
         "stock": 9
       },
       {
         "name": "L",
-        "sku": "SKU-0020-L",
         "stock": 14
       },
       {
         "name": "XL",
-        "sku": "SKU-0020-XL",
         "stock": 19
       },
       {
         "name": "XXL",
-        "sku": "SKU-0020-XXL",
         "stock": 3
       }
     ],
@@ -1957,32 +1836,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0021-XS",
         "stock": 0
       },
       {
         "name": "S",
-        "sku": "SKU-0021-S",
         "stock": 5
       },
       {
         "name": "M",
-        "sku": "SKU-0021-M",
         "stock": 10
       },
       {
         "name": "L",
-        "sku": "SKU-0021-L",
         "stock": 15
       },
       {
         "name": "XL",
-        "sku": "SKU-0021-XL",
         "stock": 20
       },
       {
         "name": "XXL",
-        "sku": "SKU-0021-XXL",
         "stock": 4
       }
     ],
@@ -2051,32 +1924,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0022-XS",
         "stock": 1
       },
       {
         "name": "S",
-        "sku": "SKU-0022-S",
         "stock": 6
       },
       {
         "name": "M",
-        "sku": "SKU-0022-M",
         "stock": 11
       },
       {
         "name": "L",
-        "sku": "SKU-0022-L",
         "stock": 16
       },
       {
         "name": "XL",
-        "sku": "SKU-0022-XL",
         "stock": 0
       },
       {
         "name": "XXL",
-        "sku": "SKU-0022-XXL",
         "stock": 5
       }
     ],
@@ -2145,32 +2012,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0023-XS",
         "stock": 2
       },
       {
         "name": "S",
-        "sku": "SKU-0023-S",
         "stock": 7
       },
       {
         "name": "M",
-        "sku": "SKU-0023-M",
         "stock": 12
       },
       {
         "name": "L",
-        "sku": "SKU-0023-L",
         "stock": 17
       },
       {
         "name": "XL",
-        "sku": "SKU-0023-XL",
         "stock": 1
       },
       {
         "name": "XXL",
-        "sku": "SKU-0023-XXL",
         "stock": 6
       }
     ],
@@ -2239,32 +2100,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0024-XS",
         "stock": 3
       },
       {
         "name": "S",
-        "sku": "SKU-0024-S",
         "stock": 8
       },
       {
         "name": "M",
-        "sku": "SKU-0024-M",
         "stock": 13
       },
       {
         "name": "L",
-        "sku": "SKU-0024-L",
         "stock": 18
       },
       {
         "name": "XL",
-        "sku": "SKU-0024-XL",
         "stock": 2
       },
       {
         "name": "XXL",
-        "sku": "SKU-0024-XXL",
         "stock": 7
       }
     ],
@@ -2333,32 +2188,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0025-XS",
         "stock": 4
       },
       {
         "name": "S",
-        "sku": "SKU-0025-S",
         "stock": 9
       },
       {
         "name": "M",
-        "sku": "SKU-0025-M",
         "stock": 14
       },
       {
         "name": "L",
-        "sku": "SKU-0025-L",
         "stock": 19
       },
       {
         "name": "XL",
-        "sku": "SKU-0025-XL",
         "stock": 3
       },
       {
         "name": "XXL",
-        "sku": "SKU-0025-XXL",
         "stock": 8
       }
     ],
@@ -2427,32 +2276,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0026-XS",
         "stock": 5
       },
       {
         "name": "S",
-        "sku": "SKU-0026-S",
         "stock": 10
       },
       {
         "name": "M",
-        "sku": "SKU-0026-M",
         "stock": 15
       },
       {
         "name": "L",
-        "sku": "SKU-0026-L",
         "stock": 20
       },
       {
         "name": "XL",
-        "sku": "SKU-0026-XL",
         "stock": 4
       },
       {
         "name": "XXL",
-        "sku": "SKU-0026-XXL",
         "stock": 9
       }
     ],
@@ -2520,32 +2363,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0027-XS",
         "stock": 6
       },
       {
         "name": "S",
-        "sku": "SKU-0027-S",
         "stock": 11
       },
       {
         "name": "M",
-        "sku": "SKU-0027-M",
         "stock": 16
       },
       {
         "name": "L",
-        "sku": "SKU-0027-L",
         "stock": 0
       },
       {
         "name": "XL",
-        "sku": "SKU-0027-XL",
         "stock": 5
       },
       {
         "name": "XXL",
-        "sku": "SKU-0027-XXL",
         "stock": 10
       }
     ],
@@ -2613,32 +2450,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0028-XS",
         "stock": 7
       },
       {
         "name": "S",
-        "sku": "SKU-0028-S",
         "stock": 12
       },
       {
         "name": "M",
-        "sku": "SKU-0028-M",
         "stock": 17
       },
       {
         "name": "L",
-        "sku": "SKU-0028-L",
         "stock": 1
       },
       {
         "name": "XL",
-        "sku": "SKU-0028-XL",
         "stock": 6
       },
       {
         "name": "XXL",
-        "sku": "SKU-0028-XXL",
         "stock": 11
       }
     ],
@@ -2707,32 +2538,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0029-XS",
         "stock": 8
       },
       {
         "name": "S",
-        "sku": "SKU-0029-S",
         "stock": 13
       },
       {
         "name": "M",
-        "sku": "SKU-0029-M",
         "stock": 18
       },
       {
         "name": "L",
-        "sku": "SKU-0029-L",
         "stock": 2
       },
       {
         "name": "XL",
-        "sku": "SKU-0029-XL",
         "stock": 7
       },
       {
         "name": "XXL",
-        "sku": "SKU-0029-XXL",
         "stock": 12
       }
     ],
@@ -2801,32 +2626,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0030-XS",
         "stock": 9
       },
       {
         "name": "S",
-        "sku": "SKU-0030-S",
         "stock": 14
       },
       {
         "name": "M",
-        "sku": "SKU-0030-M",
         "stock": 19
       },
       {
         "name": "L",
-        "sku": "SKU-0030-L",
         "stock": 3
       },
       {
         "name": "XL",
-        "sku": "SKU-0030-XL",
         "stock": 8
       },
       {
         "name": "XXL",
-        "sku": "SKU-0030-XXL",
         "stock": 13
       }
     ],
@@ -2895,32 +2714,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0031-XS",
         "stock": 10
       },
       {
         "name": "S",
-        "sku": "SKU-0031-S",
         "stock": 15
       },
       {
         "name": "M",
-        "sku": "SKU-0031-M",
         "stock": 20
       },
       {
         "name": "L",
-        "sku": "SKU-0031-L",
         "stock": 4
       },
       {
         "name": "XL",
-        "sku": "SKU-0031-XL",
         "stock": 9
       },
       {
         "name": "XXL",
-        "sku": "SKU-0031-XXL",
         "stock": 14
       }
     ],
@@ -2989,32 +2802,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0032-XS",
         "stock": 11
       },
       {
         "name": "S",
-        "sku": "SKU-0032-S",
         "stock": 16
       },
       {
         "name": "M",
-        "sku": "SKU-0032-M",
         "stock": 0
       },
       {
         "name": "L",
-        "sku": "SKU-0032-L",
         "stock": 5
       },
       {
         "name": "XL",
-        "sku": "SKU-0032-XL",
         "stock": 10
       },
       {
         "name": "XXL",
-        "sku": "SKU-0032-XXL",
         "stock": 15
       }
     ],
@@ -3083,32 +2890,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0033-XS",
         "stock": 12
       },
       {
         "name": "S",
-        "sku": "SKU-0033-S",
         "stock": 17
       },
       {
         "name": "M",
-        "sku": "SKU-0033-M",
         "stock": 1
       },
       {
         "name": "L",
-        "sku": "SKU-0033-L",
         "stock": 6
       },
       {
         "name": "XL",
-        "sku": "SKU-0033-XL",
         "stock": 11
       },
       {
         "name": "XXL",
-        "sku": "SKU-0033-XXL",
         "stock": 16
       }
     ],
@@ -3176,32 +2977,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0034-XS",
         "stock": 13
       },
       {
         "name": "S",
-        "sku": "SKU-0034-S",
         "stock": 18
       },
       {
         "name": "M",
-        "sku": "SKU-0034-M",
         "stock": 2
       },
       {
         "name": "L",
-        "sku": "SKU-0034-L",
         "stock": 7
       },
       {
         "name": "XL",
-        "sku": "SKU-0034-XL",
         "stock": 12
       },
       {
         "name": "XXL",
-        "sku": "SKU-0034-XXL",
         "stock": 17
       }
     ],
@@ -3269,32 +3064,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0035-XS",
         "stock": 14
       },
       {
         "name": "S",
-        "sku": "SKU-0035-S",
         "stock": 19
       },
       {
         "name": "M",
-        "sku": "SKU-0035-M",
         "stock": 3
       },
       {
         "name": "L",
-        "sku": "SKU-0035-L",
         "stock": 8
       },
       {
         "name": "XL",
-        "sku": "SKU-0035-XL",
         "stock": 13
       },
       {
         "name": "XXL",
-        "sku": "SKU-0035-XXL",
         "stock": 18
       }
     ],
@@ -3363,32 +3152,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0036-XS",
         "stock": 15
       },
       {
         "name": "S",
-        "sku": "SKU-0036-S",
         "stock": 20
       },
       {
         "name": "M",
-        "sku": "SKU-0036-M",
         "stock": 4
       },
       {
         "name": "L",
-        "sku": "SKU-0036-L",
         "stock": 9
       },
       {
         "name": "XL",
-        "sku": "SKU-0036-XL",
         "stock": 14
       },
       {
         "name": "XXL",
-        "sku": "SKU-0036-XXL",
         "stock": 19
       }
     ],
@@ -3457,32 +3240,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0037-XS",
         "stock": 16
       },
       {
         "name": "S",
-        "sku": "SKU-0037-S",
         "stock": 0
       },
       {
         "name": "M",
-        "sku": "SKU-0037-M",
         "stock": 5
       },
       {
         "name": "L",
-        "sku": "SKU-0037-L",
         "stock": 10
       },
       {
         "name": "XL",
-        "sku": "SKU-0037-XL",
         "stock": 15
       },
       {
         "name": "XXL",
-        "sku": "SKU-0037-XXL",
         "stock": 20
       }
     ],
@@ -3551,32 +3328,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0038-XS",
         "stock": 17
       },
       {
         "name": "S",
-        "sku": "SKU-0038-S",
         "stock": 1
       },
       {
         "name": "M",
-        "sku": "SKU-0038-M",
         "stock": 6
       },
       {
         "name": "L",
-        "sku": "SKU-0038-L",
         "stock": 11
       },
       {
         "name": "XL",
-        "sku": "SKU-0038-XL",
         "stock": 16
       },
       {
         "name": "XXL",
-        "sku": "SKU-0038-XXL",
         "stock": 0
       }
     ],
@@ -3645,32 +3416,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0039-XS",
         "stock": 18
       },
       {
         "name": "S",
-        "sku": "SKU-0039-S",
         "stock": 2
       },
       {
         "name": "M",
-        "sku": "SKU-0039-M",
         "stock": 7
       },
       {
         "name": "L",
-        "sku": "SKU-0039-L",
         "stock": 12
       },
       {
         "name": "XL",
-        "sku": "SKU-0039-XL",
         "stock": 17
       },
       {
         "name": "XXL",
-        "sku": "SKU-0039-XXL",
         "stock": 1
       }
     ],
@@ -3739,32 +3504,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0040-XS",
         "stock": 19
       },
       {
         "name": "S",
-        "sku": "SKU-0040-S",
         "stock": 3
       },
       {
         "name": "M",
-        "sku": "SKU-0040-M",
         "stock": 8
       },
       {
         "name": "L",
-        "sku": "SKU-0040-L",
         "stock": 13
       },
       {
         "name": "XL",
-        "sku": "SKU-0040-XL",
         "stock": 18
       },
       {
         "name": "XXL",
-        "sku": "SKU-0040-XXL",
         "stock": 2
       }
     ],
@@ -3832,32 +3591,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0041-XS",
         "stock": 20
       },
       {
         "name": "S",
-        "sku": "SKU-0041-S",
         "stock": 4
       },
       {
         "name": "M",
-        "sku": "SKU-0041-M",
         "stock": 9
       },
       {
         "name": "L",
-        "sku": "SKU-0041-L",
         "stock": 14
       },
       {
         "name": "XL",
-        "sku": "SKU-0041-XL",
         "stock": 19
       },
       {
         "name": "XXL",
-        "sku": "SKU-0041-XXL",
         "stock": 3
       }
     ],
@@ -3925,32 +3678,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0042-XS",
         "stock": 0
       },
       {
         "name": "S",
-        "sku": "SKU-0042-S",
         "stock": 5
       },
       {
         "name": "M",
-        "sku": "SKU-0042-M",
         "stock": 10
       },
       {
         "name": "L",
-        "sku": "SKU-0042-L",
         "stock": 15
       },
       {
         "name": "XL",
-        "sku": "SKU-0042-XL",
         "stock": 20
       },
       {
         "name": "XXL",
-        "sku": "SKU-0042-XXL",
         "stock": 4
       }
     ],
@@ -4019,32 +3766,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0043-XS",
         "stock": 1
       },
       {
         "name": "S",
-        "sku": "SKU-0043-S",
         "stock": 6
       },
       {
         "name": "M",
-        "sku": "SKU-0043-M",
         "stock": 11
       },
       {
         "name": "L",
-        "sku": "SKU-0043-L",
         "stock": 16
       },
       {
         "name": "XL",
-        "sku": "SKU-0043-XL",
         "stock": 0
       },
       {
         "name": "XXL",
-        "sku": "SKU-0043-XXL",
         "stock": 5
       }
     ],
@@ -4113,32 +3854,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0044-XS",
         "stock": 2
       },
       {
         "name": "S",
-        "sku": "SKU-0044-S",
         "stock": 7
       },
       {
         "name": "M",
-        "sku": "SKU-0044-M",
         "stock": 12
       },
       {
         "name": "L",
-        "sku": "SKU-0044-L",
         "stock": 17
       },
       {
         "name": "XL",
-        "sku": "SKU-0044-XL",
         "stock": 1
       },
       {
         "name": "XXL",
-        "sku": "SKU-0044-XXL",
         "stock": 6
       }
     ],
@@ -4207,32 +3942,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0045-XS",
         "stock": 3
       },
       {
         "name": "S",
-        "sku": "SKU-0045-S",
         "stock": 8
       },
       {
         "name": "M",
-        "sku": "SKU-0045-M",
         "stock": 13
       },
       {
         "name": "L",
-        "sku": "SKU-0045-L",
         "stock": 18
       },
       {
         "name": "XL",
-        "sku": "SKU-0045-XL",
         "stock": 2
       },
       {
         "name": "XXL",
-        "sku": "SKU-0045-XXL",
         "stock": 7
       }
     ],
@@ -4301,32 +4030,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0046-XS",
         "stock": 4
       },
       {
         "name": "S",
-        "sku": "SKU-0046-S",
         "stock": 9
       },
       {
         "name": "M",
-        "sku": "SKU-0046-M",
         "stock": 14
       },
       {
         "name": "L",
-        "sku": "SKU-0046-L",
         "stock": 19
       },
       {
         "name": "XL",
-        "sku": "SKU-0046-XL",
         "stock": 3
       },
       {
         "name": "XXL",
-        "sku": "SKU-0046-XXL",
         "stock": 8
       }
     ],
@@ -4395,32 +4118,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0047-XS",
         "stock": 5
       },
       {
         "name": "S",
-        "sku": "SKU-0047-S",
         "stock": 10
       },
       {
         "name": "M",
-        "sku": "SKU-0047-M",
         "stock": 15
       },
       {
         "name": "L",
-        "sku": "SKU-0047-L",
         "stock": 20
       },
       {
         "name": "XL",
-        "sku": "SKU-0047-XL",
         "stock": 4
       },
       {
         "name": "XXL",
-        "sku": "SKU-0047-XXL",
         "stock": 9
       }
     ],
@@ -4488,32 +4205,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0048-XS",
         "stock": 6
       },
       {
         "name": "S",
-        "sku": "SKU-0048-S",
         "stock": 11
       },
       {
         "name": "M",
-        "sku": "SKU-0048-M",
         "stock": 16
       },
       {
         "name": "L",
-        "sku": "SKU-0048-L",
         "stock": 0
       },
       {
         "name": "XL",
-        "sku": "SKU-0048-XL",
         "stock": 5
       },
       {
         "name": "XXL",
-        "sku": "SKU-0048-XXL",
         "stock": 10
       }
     ],
@@ -4581,32 +4292,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0049-XS",
         "stock": 7
       },
       {
         "name": "S",
-        "sku": "SKU-0049-S",
         "stock": 12
       },
       {
         "name": "M",
-        "sku": "SKU-0049-M",
         "stock": 17
       },
       {
         "name": "L",
-        "sku": "SKU-0049-L",
         "stock": 1
       },
       {
         "name": "XL",
-        "sku": "SKU-0049-XL",
         "stock": 6
       },
       {
         "name": "XXL",
-        "sku": "SKU-0049-XXL",
         "stock": 11
       }
     ],
@@ -4675,32 +4380,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0050-XS",
         "stock": 8
       },
       {
         "name": "S",
-        "sku": "SKU-0050-S",
         "stock": 13
       },
       {
         "name": "M",
-        "sku": "SKU-0050-M",
         "stock": 18
       },
       {
         "name": "L",
-        "sku": "SKU-0050-L",
         "stock": 2
       },
       {
         "name": "XL",
-        "sku": "SKU-0050-XL",
         "stock": 7
       },
       {
         "name": "XXL",
-        "sku": "SKU-0050-XXL",
         "stock": 12
       }
     ],
@@ -4769,32 +4468,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0051-XS",
         "stock": 9
       },
       {
         "name": "S",
-        "sku": "SKU-0051-S",
         "stock": 14
       },
       {
         "name": "M",
-        "sku": "SKU-0051-M",
         "stock": 19
       },
       {
         "name": "L",
-        "sku": "SKU-0051-L",
         "stock": 3
       },
       {
         "name": "XL",
-        "sku": "SKU-0051-XL",
         "stock": 8
       },
       {
         "name": "XXL",
-        "sku": "SKU-0051-XXL",
         "stock": 13
       }
     ],
@@ -4863,32 +4556,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0052-XS",
         "stock": 10
       },
       {
         "name": "S",
-        "sku": "SKU-0052-S",
         "stock": 15
       },
       {
         "name": "M",
-        "sku": "SKU-0052-M",
         "stock": 20
       },
       {
         "name": "L",
-        "sku": "SKU-0052-L",
         "stock": 4
       },
       {
         "name": "XL",
-        "sku": "SKU-0052-XL",
         "stock": 9
       },
       {
         "name": "XXL",
-        "sku": "SKU-0052-XXL",
         "stock": 14
       }
     ],
@@ -4957,32 +4644,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0053-XS",
         "stock": 11
       },
       {
         "name": "S",
-        "sku": "SKU-0053-S",
         "stock": 16
       },
       {
         "name": "M",
-        "sku": "SKU-0053-M",
         "stock": 0
       },
       {
         "name": "L",
-        "sku": "SKU-0053-L",
         "stock": 5
       },
       {
         "name": "XL",
-        "sku": "SKU-0053-XL",
         "stock": 10
       },
       {
         "name": "XXL",
-        "sku": "SKU-0053-XXL",
         "stock": 15
       }
     ],
@@ -5051,32 +4732,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0054-XS",
         "stock": 12
       },
       {
         "name": "S",
-        "sku": "SKU-0054-S",
         "stock": 17
       },
       {
         "name": "M",
-        "sku": "SKU-0054-M",
         "stock": 1
       },
       {
         "name": "L",
-        "sku": "SKU-0054-L",
         "stock": 6
       },
       {
         "name": "XL",
-        "sku": "SKU-0054-XL",
         "stock": 11
       },
       {
         "name": "XXL",
-        "sku": "SKU-0054-XXL",
         "stock": 16
       }
     ],
@@ -5144,32 +4819,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0055-XS",
         "stock": 13
       },
       {
         "name": "S",
-        "sku": "SKU-0055-S",
         "stock": 18
       },
       {
         "name": "M",
-        "sku": "SKU-0055-M",
         "stock": 2
       },
       {
         "name": "L",
-        "sku": "SKU-0055-L",
         "stock": 7
       },
       {
         "name": "XL",
-        "sku": "SKU-0055-XL",
         "stock": 12
       },
       {
         "name": "XXL",
-        "sku": "SKU-0055-XXL",
         "stock": 17
       }
     ],
@@ -5237,32 +4906,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0056-XS",
         "stock": 14
       },
       {
         "name": "S",
-        "sku": "SKU-0056-S",
         "stock": 19
       },
       {
         "name": "M",
-        "sku": "SKU-0056-M",
         "stock": 3
       },
       {
         "name": "L",
-        "sku": "SKU-0056-L",
         "stock": 8
       },
       {
         "name": "XL",
-        "sku": "SKU-0056-XL",
         "stock": 13
       },
       {
         "name": "XXL",
-        "sku": "SKU-0056-XXL",
         "stock": 18
       }
     ],
@@ -5331,32 +4994,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0057-XS",
         "stock": 15
       },
       {
         "name": "S",
-        "sku": "SKU-0057-S",
         "stock": 20
       },
       {
         "name": "M",
-        "sku": "SKU-0057-M",
         "stock": 4
       },
       {
         "name": "L",
-        "sku": "SKU-0057-L",
         "stock": 9
       },
       {
         "name": "XL",
-        "sku": "SKU-0057-XL",
         "stock": 14
       },
       {
         "name": "XXL",
-        "sku": "SKU-0057-XXL",
         "stock": 19
       }
     ],
@@ -5425,32 +5082,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0058-XS",
         "stock": 16
       },
       {
         "name": "S",
-        "sku": "SKU-0058-S",
         "stock": 0
       },
       {
         "name": "M",
-        "sku": "SKU-0058-M",
         "stock": 5
       },
       {
         "name": "L",
-        "sku": "SKU-0058-L",
         "stock": 10
       },
       {
         "name": "XL",
-        "sku": "SKU-0058-XL",
         "stock": 15
       },
       {
         "name": "XXL",
-        "sku": "SKU-0058-XXL",
         "stock": 20
       }
     ],
@@ -5519,32 +5170,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0059-XS",
         "stock": 17
       },
       {
         "name": "S",
-        "sku": "SKU-0059-S",
         "stock": 1
       },
       {
         "name": "M",
-        "sku": "SKU-0059-M",
         "stock": 6
       },
       {
         "name": "L",
-        "sku": "SKU-0059-L",
         "stock": 11
       },
       {
         "name": "XL",
-        "sku": "SKU-0059-XL",
         "stock": 16
       },
       {
         "name": "XXL",
-        "sku": "SKU-0059-XXL",
         "stock": 0
       }
     ],
@@ -5613,32 +5258,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0060-XS",
         "stock": 18
       },
       {
         "name": "S",
-        "sku": "SKU-0060-S",
         "stock": 2
       },
       {
         "name": "M",
-        "sku": "SKU-0060-M",
         "stock": 7
       },
       {
         "name": "L",
-        "sku": "SKU-0060-L",
         "stock": 12
       },
       {
         "name": "XL",
-        "sku": "SKU-0060-XL",
         "stock": 17
       },
       {
         "name": "XXL",
-        "sku": "SKU-0060-XXL",
         "stock": 1
       }
     ],
@@ -5707,32 +5346,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0061-XS",
         "stock": 19
       },
       {
         "name": "S",
-        "sku": "SKU-0061-S",
         "stock": 3
       },
       {
         "name": "M",
-        "sku": "SKU-0061-M",
         "stock": 8
       },
       {
         "name": "L",
-        "sku": "SKU-0061-L",
         "stock": 13
       },
       {
         "name": "XL",
-        "sku": "SKU-0061-XL",
         "stock": 18
       },
       {
         "name": "XXL",
-        "sku": "SKU-0061-XXL",
         "stock": 2
       }
     ],
@@ -5800,32 +5433,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0062-XS",
         "stock": 20
       },
       {
         "name": "S",
-        "sku": "SKU-0062-S",
         "stock": 4
       },
       {
         "name": "M",
-        "sku": "SKU-0062-M",
         "stock": 9
       },
       {
         "name": "L",
-        "sku": "SKU-0062-L",
         "stock": 14
       },
       {
         "name": "XL",
-        "sku": "SKU-0062-XL",
         "stock": 19
       },
       {
         "name": "XXL",
-        "sku": "SKU-0062-XXL",
         "stock": 3
       }
     ],
@@ -5893,32 +5520,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0063-XS",
         "stock": 0
       },
       {
         "name": "S",
-        "sku": "SKU-0063-S",
         "stock": 5
       },
       {
         "name": "M",
-        "sku": "SKU-0063-M",
         "stock": 10
       },
       {
         "name": "L",
-        "sku": "SKU-0063-L",
         "stock": 15
       },
       {
         "name": "XL",
-        "sku": "SKU-0063-XL",
         "stock": 20
       },
       {
         "name": "XXL",
-        "sku": "SKU-0063-XXL",
         "stock": 4
       }
     ],
@@ -5987,32 +5608,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0064-XS",
         "stock": 1
       },
       {
         "name": "S",
-        "sku": "SKU-0064-S",
         "stock": 6
       },
       {
         "name": "M",
-        "sku": "SKU-0064-M",
         "stock": 11
       },
       {
         "name": "L",
-        "sku": "SKU-0064-L",
         "stock": 16
       },
       {
         "name": "XL",
-        "sku": "SKU-0064-XL",
         "stock": 0
       },
       {
         "name": "XXL",
-        "sku": "SKU-0064-XXL",
         "stock": 5
       }
     ],
@@ -6081,32 +5696,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0065-XS",
         "stock": 2
       },
       {
         "name": "S",
-        "sku": "SKU-0065-S",
         "stock": 7
       },
       {
         "name": "M",
-        "sku": "SKU-0065-M",
         "stock": 12
       },
       {
         "name": "L",
-        "sku": "SKU-0065-L",
         "stock": 17
       },
       {
         "name": "XL",
-        "sku": "SKU-0065-XL",
         "stock": 1
       },
       {
         "name": "XXL",
-        "sku": "SKU-0065-XXL",
         "stock": 6
       }
     ],
@@ -6175,32 +5784,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0066-XS",
         "stock": 3
       },
       {
         "name": "S",
-        "sku": "SKU-0066-S",
         "stock": 8
       },
       {
         "name": "M",
-        "sku": "SKU-0066-M",
         "stock": 13
       },
       {
         "name": "L",
-        "sku": "SKU-0066-L",
         "stock": 18
       },
       {
         "name": "XL",
-        "sku": "SKU-0066-XL",
         "stock": 2
       },
       {
         "name": "XXL",
-        "sku": "SKU-0066-XXL",
         "stock": 7
       }
     ],
@@ -6269,32 +5872,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0067-XS",
         "stock": 4
       },
       {
         "name": "S",
-        "sku": "SKU-0067-S",
         "stock": 9
       },
       {
         "name": "M",
-        "sku": "SKU-0067-M",
         "stock": 14
       },
       {
         "name": "L",
-        "sku": "SKU-0067-L",
         "stock": 19
       },
       {
         "name": "XL",
-        "sku": "SKU-0067-XL",
         "stock": 3
       },
       {
         "name": "XXL",
-        "sku": "SKU-0067-XXL",
         "stock": 8
       }
     ],
@@ -6363,32 +5960,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0068-XS",
         "stock": 5
       },
       {
         "name": "S",
-        "sku": "SKU-0068-S",
         "stock": 10
       },
       {
         "name": "M",
-        "sku": "SKU-0068-M",
         "stock": 15
       },
       {
         "name": "L",
-        "sku": "SKU-0068-L",
         "stock": 20
       },
       {
         "name": "XL",
-        "sku": "SKU-0068-XL",
         "stock": 4
       },
       {
         "name": "XXL",
-        "sku": "SKU-0068-XXL",
         "stock": 9
       }
     ],
@@ -6456,32 +6047,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0069-XS",
         "stock": 6
       },
       {
         "name": "S",
-        "sku": "SKU-0069-S",
         "stock": 11
       },
       {
         "name": "M",
-        "sku": "SKU-0069-M",
         "stock": 16
       },
       {
         "name": "L",
-        "sku": "SKU-0069-L",
         "stock": 0
       },
       {
         "name": "XL",
-        "sku": "SKU-0069-XL",
         "stock": 5
       },
       {
         "name": "XXL",
-        "sku": "SKU-0069-XXL",
         "stock": 10
       }
     ],
@@ -6549,32 +6134,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0070-XS",
         "stock": 7
       },
       {
         "name": "S",
-        "sku": "SKU-0070-S",
         "stock": 12
       },
       {
         "name": "M",
-        "sku": "SKU-0070-M",
         "stock": 17
       },
       {
         "name": "L",
-        "sku": "SKU-0070-L",
         "stock": 1
       },
       {
         "name": "XL",
-        "sku": "SKU-0070-XL",
         "stock": 6
       },
       {
         "name": "XXL",
-        "sku": "SKU-0070-XXL",
         "stock": 11
       }
     ],
@@ -6643,32 +6222,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0071-XS",
         "stock": 8
       },
       {
         "name": "S",
-        "sku": "SKU-0071-S",
         "stock": 13
       },
       {
         "name": "M",
-        "sku": "SKU-0071-M",
         "stock": 18
       },
       {
         "name": "L",
-        "sku": "SKU-0071-L",
         "stock": 2
       },
       {
         "name": "XL",
-        "sku": "SKU-0071-XL",
         "stock": 7
       },
       {
         "name": "XXL",
-        "sku": "SKU-0071-XXL",
         "stock": 12
       }
     ],
@@ -6737,32 +6310,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0072-XS",
         "stock": 9
       },
       {
         "name": "S",
-        "sku": "SKU-0072-S",
         "stock": 14
       },
       {
         "name": "M",
-        "sku": "SKU-0072-M",
         "stock": 19
       },
       {
         "name": "L",
-        "sku": "SKU-0072-L",
         "stock": 3
       },
       {
         "name": "XL",
-        "sku": "SKU-0072-XL",
         "stock": 8
       },
       {
         "name": "XXL",
-        "sku": "SKU-0072-XXL",
         "stock": 13
       }
     ],
@@ -6831,32 +6398,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0073-XS",
         "stock": 10
       },
       {
         "name": "S",
-        "sku": "SKU-0073-S",
         "stock": 15
       },
       {
         "name": "M",
-        "sku": "SKU-0073-M",
         "stock": 20
       },
       {
         "name": "L",
-        "sku": "SKU-0073-L",
         "stock": 4
       },
       {
         "name": "XL",
-        "sku": "SKU-0073-XL",
         "stock": 9
       },
       {
         "name": "XXL",
-        "sku": "SKU-0073-XXL",
         "stock": 14
       }
     ],
@@ -6925,32 +6486,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0074-XS",
         "stock": 11
       },
       {
         "name": "S",
-        "sku": "SKU-0074-S",
         "stock": 16
       },
       {
         "name": "M",
-        "sku": "SKU-0074-M",
         "stock": 0
       },
       {
         "name": "L",
-        "sku": "SKU-0074-L",
         "stock": 5
       },
       {
         "name": "XL",
-        "sku": "SKU-0074-XL",
         "stock": 10
       },
       {
         "name": "XXL",
-        "sku": "SKU-0074-XXL",
         "stock": 15
       }
     ],
@@ -7019,32 +6574,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0075-XS",
         "stock": 12
       },
       {
         "name": "S",
-        "sku": "SKU-0075-S",
         "stock": 17
       },
       {
         "name": "M",
-        "sku": "SKU-0075-M",
         "stock": 1
       },
       {
         "name": "L",
-        "sku": "SKU-0075-L",
         "stock": 6
       },
       {
         "name": "XL",
-        "sku": "SKU-0075-XL",
         "stock": 11
       },
       {
         "name": "XXL",
-        "sku": "SKU-0075-XXL",
         "stock": 16
       }
     ],
@@ -7112,32 +6661,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0076-XS",
         "stock": 13
       },
       {
         "name": "S",
-        "sku": "SKU-0076-S",
         "stock": 18
       },
       {
         "name": "M",
-        "sku": "SKU-0076-M",
         "stock": 2
       },
       {
         "name": "L",
-        "sku": "SKU-0076-L",
         "stock": 7
       },
       {
         "name": "XL",
-        "sku": "SKU-0076-XL",
         "stock": 12
       },
       {
         "name": "XXL",
-        "sku": "SKU-0076-XXL",
         "stock": 17
       }
     ],
@@ -7205,32 +6748,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0077-XS",
         "stock": 14
       },
       {
         "name": "S",
-        "sku": "SKU-0077-S",
         "stock": 19
       },
       {
         "name": "M",
-        "sku": "SKU-0077-M",
         "stock": 3
       },
       {
         "name": "L",
-        "sku": "SKU-0077-L",
         "stock": 8
       },
       {
         "name": "XL",
-        "sku": "SKU-0077-XL",
         "stock": 13
       },
       {
         "name": "XXL",
-        "sku": "SKU-0077-XXL",
         "stock": 18
       }
     ],
@@ -7299,32 +6836,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0078-XS",
         "stock": 15
       },
       {
         "name": "S",
-        "sku": "SKU-0078-S",
         "stock": 20
       },
       {
         "name": "M",
-        "sku": "SKU-0078-M",
         "stock": 4
       },
       {
         "name": "L",
-        "sku": "SKU-0078-L",
         "stock": 9
       },
       {
         "name": "XL",
-        "sku": "SKU-0078-XL",
         "stock": 14
       },
       {
         "name": "XXL",
-        "sku": "SKU-0078-XXL",
         "stock": 19
       }
     ],
@@ -7393,32 +6924,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0079-XS",
         "stock": 16
       },
       {
         "name": "S",
-        "sku": "SKU-0079-S",
         "stock": 0
       },
       {
         "name": "M",
-        "sku": "SKU-0079-M",
         "stock": 5
       },
       {
         "name": "L",
-        "sku": "SKU-0079-L",
         "stock": 10
       },
       {
         "name": "XL",
-        "sku": "SKU-0079-XL",
         "stock": 15
       },
       {
         "name": "XXL",
-        "sku": "SKU-0079-XXL",
         "stock": 20
       }
     ],
@@ -7487,32 +7012,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0080-XS",
         "stock": 17
       },
       {
         "name": "S",
-        "sku": "SKU-0080-S",
         "stock": 1
       },
       {
         "name": "M",
-        "sku": "SKU-0080-M",
         "stock": 6
       },
       {
         "name": "L",
-        "sku": "SKU-0080-L",
         "stock": 11
       },
       {
         "name": "XL",
-        "sku": "SKU-0080-XL",
         "stock": 16
       },
       {
         "name": "XXL",
-        "sku": "SKU-0080-XXL",
         "stock": 0
       }
     ],
@@ -7581,32 +7100,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0081-XS",
         "stock": 18
       },
       {
         "name": "S",
-        "sku": "SKU-0081-S",
         "stock": 2
       },
       {
         "name": "M",
-        "sku": "SKU-0081-M",
         "stock": 7
       },
       {
         "name": "L",
-        "sku": "SKU-0081-L",
         "stock": 12
       },
       {
         "name": "XL",
-        "sku": "SKU-0081-XL",
         "stock": 17
       },
       {
         "name": "XXL",
-        "sku": "SKU-0081-XXL",
         "stock": 1
       }
     ],
@@ -7675,32 +7188,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0082-XS",
         "stock": 19
       },
       {
         "name": "S",
-        "sku": "SKU-0082-S",
         "stock": 3
       },
       {
         "name": "M",
-        "sku": "SKU-0082-M",
         "stock": 8
       },
       {
         "name": "L",
-        "sku": "SKU-0082-L",
         "stock": 13
       },
       {
         "name": "XL",
-        "sku": "SKU-0082-XL",
         "stock": 18
       },
       {
         "name": "XXL",
-        "sku": "SKU-0082-XXL",
         "stock": 2
       }
     ],
@@ -7768,32 +7275,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0083-XS",
         "stock": 20
       },
       {
         "name": "S",
-        "sku": "SKU-0083-S",
         "stock": 4
       },
       {
         "name": "M",
-        "sku": "SKU-0083-M",
         "stock": 9
       },
       {
         "name": "L",
-        "sku": "SKU-0083-L",
         "stock": 14
       },
       {
         "name": "XL",
-        "sku": "SKU-0083-XL",
         "stock": 19
       },
       {
         "name": "XXL",
-        "sku": "SKU-0083-XXL",
         "stock": 3
       }
     ],
@@ -7861,32 +7362,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0084-XS",
         "stock": 0
       },
       {
         "name": "S",
-        "sku": "SKU-0084-S",
         "stock": 5
       },
       {
         "name": "M",
-        "sku": "SKU-0084-M",
         "stock": 10
       },
       {
         "name": "L",
-        "sku": "SKU-0084-L",
         "stock": 15
       },
       {
         "name": "XL",
-        "sku": "SKU-0084-XL",
         "stock": 20
       },
       {
         "name": "XXL",
-        "sku": "SKU-0084-XXL",
         "stock": 4
       }
     ],
@@ -7955,32 +7450,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0085-XS",
         "stock": 1
       },
       {
         "name": "S",
-        "sku": "SKU-0085-S",
         "stock": 6
       },
       {
         "name": "M",
-        "sku": "SKU-0085-M",
         "stock": 11
       },
       {
         "name": "L",
-        "sku": "SKU-0085-L",
         "stock": 16
       },
       {
         "name": "XL",
-        "sku": "SKU-0085-XL",
         "stock": 0
       },
       {
         "name": "XXL",
-        "sku": "SKU-0085-XXL",
         "stock": 5
       }
     ],
@@ -8049,32 +7538,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0086-XS",
         "stock": 2
       },
       {
         "name": "S",
-        "sku": "SKU-0086-S",
         "stock": 7
       },
       {
         "name": "M",
-        "sku": "SKU-0086-M",
         "stock": 12
       },
       {
         "name": "L",
-        "sku": "SKU-0086-L",
         "stock": 17
       },
       {
         "name": "XL",
-        "sku": "SKU-0086-XL",
         "stock": 1
       },
       {
         "name": "XXL",
-        "sku": "SKU-0086-XXL",
         "stock": 6
       }
     ],
@@ -8143,32 +7626,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0087-XS",
         "stock": 3
       },
       {
         "name": "S",
-        "sku": "SKU-0087-S",
         "stock": 8
       },
       {
         "name": "M",
-        "sku": "SKU-0087-M",
         "stock": 13
       },
       {
         "name": "L",
-        "sku": "SKU-0087-L",
         "stock": 18
       },
       {
         "name": "XL",
-        "sku": "SKU-0087-XL",
         "stock": 2
       },
       {
         "name": "XXL",
-        "sku": "SKU-0087-XXL",
         "stock": 7
       }
     ],
@@ -8237,32 +7714,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0088-XS",
         "stock": 4
       },
       {
         "name": "S",
-        "sku": "SKU-0088-S",
         "stock": 9
       },
       {
         "name": "M",
-        "sku": "SKU-0088-M",
         "stock": 14
       },
       {
         "name": "L",
-        "sku": "SKU-0088-L",
         "stock": 19
       },
       {
         "name": "XL",
-        "sku": "SKU-0088-XL",
         "stock": 3
       },
       {
         "name": "XXL",
-        "sku": "SKU-0088-XXL",
         "stock": 8
       }
     ],
@@ -8331,32 +7802,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0089-XS",
         "stock": 5
       },
       {
         "name": "S",
-        "sku": "SKU-0089-S",
         "stock": 10
       },
       {
         "name": "M",
-        "sku": "SKU-0089-M",
         "stock": 15
       },
       {
         "name": "L",
-        "sku": "SKU-0089-L",
         "stock": 20
       },
       {
         "name": "XL",
-        "sku": "SKU-0089-XL",
         "stock": 4
       },
       {
         "name": "XXL",
-        "sku": "SKU-0089-XXL",
         "stock": 9
       }
     ],
@@ -8424,32 +7889,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0090-XS",
         "stock": 6
       },
       {
         "name": "S",
-        "sku": "SKU-0090-S",
         "stock": 11
       },
       {
         "name": "M",
-        "sku": "SKU-0090-M",
         "stock": 16
       },
       {
         "name": "L",
-        "sku": "SKU-0090-L",
         "stock": 0
       },
       {
         "name": "XL",
-        "sku": "SKU-0090-XL",
         "stock": 5
       },
       {
         "name": "XXL",
-        "sku": "SKU-0090-XXL",
         "stock": 10
       }
     ],
@@ -8517,32 +7976,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0091-XS",
         "stock": 7
       },
       {
         "name": "S",
-        "sku": "SKU-0091-S",
         "stock": 12
       },
       {
         "name": "M",
-        "sku": "SKU-0091-M",
         "stock": 17
       },
       {
         "name": "L",
-        "sku": "SKU-0091-L",
         "stock": 1
       },
       {
         "name": "XL",
-        "sku": "SKU-0091-XL",
         "stock": 6
       },
       {
         "name": "XXL",
-        "sku": "SKU-0091-XXL",
         "stock": 11
       }
     ],
@@ -8611,32 +8064,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0092-XS",
         "stock": 8
       },
       {
         "name": "S",
-        "sku": "SKU-0092-S",
         "stock": 13
       },
       {
         "name": "M",
-        "sku": "SKU-0092-M",
         "stock": 18
       },
       {
         "name": "L",
-        "sku": "SKU-0092-L",
         "stock": 2
       },
       {
         "name": "XL",
-        "sku": "SKU-0092-XL",
         "stock": 7
       },
       {
         "name": "XXL",
-        "sku": "SKU-0092-XXL",
         "stock": 12
       }
     ],
@@ -8705,32 +8152,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0093-XS",
         "stock": 9
       },
       {
         "name": "S",
-        "sku": "SKU-0093-S",
         "stock": 14
       },
       {
         "name": "M",
-        "sku": "SKU-0093-M",
         "stock": 19
       },
       {
         "name": "L",
-        "sku": "SKU-0093-L",
         "stock": 3
       },
       {
         "name": "XL",
-        "sku": "SKU-0093-XL",
         "stock": 8
       },
       {
         "name": "XXL",
-        "sku": "SKU-0093-XXL",
         "stock": 13
       }
     ],
@@ -8799,32 +8240,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0094-XS",
         "stock": 10
       },
       {
         "name": "S",
-        "sku": "SKU-0094-S",
         "stock": 15
       },
       {
         "name": "M",
-        "sku": "SKU-0094-M",
         "stock": 20
       },
       {
         "name": "L",
-        "sku": "SKU-0094-L",
         "stock": 4
       },
       {
         "name": "XL",
-        "sku": "SKU-0094-XL",
         "stock": 9
       },
       {
         "name": "XXL",
-        "sku": "SKU-0094-XXL",
         "stock": 14
       }
     ],
@@ -8893,32 +8328,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0095-XS",
         "stock": 11
       },
       {
         "name": "S",
-        "sku": "SKU-0095-S",
         "stock": 16
       },
       {
         "name": "M",
-        "sku": "SKU-0095-M",
         "stock": 0
       },
       {
         "name": "L",
-        "sku": "SKU-0095-L",
         "stock": 5
       },
       {
         "name": "XL",
-        "sku": "SKU-0095-XL",
         "stock": 10
       },
       {
         "name": "XXL",
-        "sku": "SKU-0095-XXL",
         "stock": 15
       }
     ],
@@ -8987,32 +8416,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0096-XS",
         "stock": 12
       },
       {
         "name": "S",
-        "sku": "SKU-0096-S",
         "stock": 17
       },
       {
         "name": "M",
-        "sku": "SKU-0096-M",
         "stock": 1
       },
       {
         "name": "L",
-        "sku": "SKU-0096-L",
         "stock": 6
       },
       {
         "name": "XL",
-        "sku": "SKU-0096-XL",
         "stock": 11
       },
       {
         "name": "XXL",
-        "sku": "SKU-0096-XXL",
         "stock": 16
       }
     ],
@@ -9080,32 +8503,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0097-XS",
         "stock": 13
       },
       {
         "name": "S",
-        "sku": "SKU-0097-S",
         "stock": 18
       },
       {
         "name": "M",
-        "sku": "SKU-0097-M",
         "stock": 2
       },
       {
         "name": "L",
-        "sku": "SKU-0097-L",
         "stock": 7
       },
       {
         "name": "XL",
-        "sku": "SKU-0097-XL",
         "stock": 12
       },
       {
         "name": "XXL",
-        "sku": "SKU-0097-XXL",
         "stock": 17
       }
     ],
@@ -9173,32 +8590,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0098-XS",
         "stock": 14
       },
       {
         "name": "S",
-        "sku": "SKU-0098-S",
         "stock": 19
       },
       {
         "name": "M",
-        "sku": "SKU-0098-M",
         "stock": 3
       },
       {
         "name": "L",
-        "sku": "SKU-0098-L",
         "stock": 8
       },
       {
         "name": "XL",
-        "sku": "SKU-0098-XL",
         "stock": 13
       },
       {
         "name": "XXL",
-        "sku": "SKU-0098-XXL",
         "stock": 18
       }
     ],
@@ -9267,32 +8678,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0099-XS",
         "stock": 15
       },
       {
         "name": "S",
-        "sku": "SKU-0099-S",
         "stock": 20
       },
       {
         "name": "M",
-        "sku": "SKU-0099-M",
         "stock": 4
       },
       {
         "name": "L",
-        "sku": "SKU-0099-L",
         "stock": 9
       },
       {
         "name": "XL",
-        "sku": "SKU-0099-XL",
         "stock": 14
       },
       {
         "name": "XXL",
-        "sku": "SKU-0099-XXL",
         "stock": 19
       }
     ],
@@ -9361,32 +8766,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0100-XS",
         "stock": 16
       },
       {
         "name": "S",
-        "sku": "SKU-0100-S",
         "stock": 0
       },
       {
         "name": "M",
-        "sku": "SKU-0100-M",
         "stock": 5
       },
       {
         "name": "L",
-        "sku": "SKU-0100-L",
         "stock": 10
       },
       {
         "name": "XL",
-        "sku": "SKU-0100-XL",
         "stock": 15
       },
       {
         "name": "XXL",
-        "sku": "SKU-0100-XXL",
         "stock": 20
       }
     ],
@@ -9455,32 +8854,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0101-XS",
         "stock": 17
       },
       {
         "name": "S",
-        "sku": "SKU-0101-S",
         "stock": 1
       },
       {
         "name": "M",
-        "sku": "SKU-0101-M",
         "stock": 6
       },
       {
         "name": "L",
-        "sku": "SKU-0101-L",
         "stock": 11
       },
       {
         "name": "XL",
-        "sku": "SKU-0101-XL",
         "stock": 16
       },
       {
         "name": "XXL",
-        "sku": "SKU-0101-XXL",
         "stock": 0
       }
     ],
@@ -9549,32 +8942,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0102-XS",
         "stock": 18
       },
       {
         "name": "S",
-        "sku": "SKU-0102-S",
         "stock": 2
       },
       {
         "name": "M",
-        "sku": "SKU-0102-M",
         "stock": 7
       },
       {
         "name": "L",
-        "sku": "SKU-0102-L",
         "stock": 12
       },
       {
         "name": "XL",
-        "sku": "SKU-0102-XL",
         "stock": 17
       },
       {
         "name": "XXL",
-        "sku": "SKU-0102-XXL",
         "stock": 1
       }
     ],
@@ -9643,32 +9030,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0103-XS",
         "stock": 19
       },
       {
         "name": "S",
-        "sku": "SKU-0103-S",
         "stock": 3
       },
       {
         "name": "M",
-        "sku": "SKU-0103-M",
         "stock": 8
       },
       {
         "name": "L",
-        "sku": "SKU-0103-L",
         "stock": 13
       },
       {
         "name": "XL",
-        "sku": "SKU-0103-XL",
         "stock": 18
       },
       {
         "name": "XXL",
-        "sku": "SKU-0103-XXL",
         "stock": 2
       }
     ],
@@ -9736,32 +9117,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0104-XS",
         "stock": 20
       },
       {
         "name": "S",
-        "sku": "SKU-0104-S",
         "stock": 4
       },
       {
         "name": "M",
-        "sku": "SKU-0104-M",
         "stock": 9
       },
       {
         "name": "L",
-        "sku": "SKU-0104-L",
         "stock": 14
       },
       {
         "name": "XL",
-        "sku": "SKU-0104-XL",
         "stock": 19
       },
       {
         "name": "XXL",
-        "sku": "SKU-0104-XXL",
         "stock": 3
       }
     ],
@@ -9829,32 +9204,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0105-XS",
         "stock": 0
       },
       {
         "name": "S",
-        "sku": "SKU-0105-S",
         "stock": 5
       },
       {
         "name": "M",
-        "sku": "SKU-0105-M",
         "stock": 10
       },
       {
         "name": "L",
-        "sku": "SKU-0105-L",
         "stock": 15
       },
       {
         "name": "XL",
-        "sku": "SKU-0105-XL",
         "stock": 20
       },
       {
         "name": "XXL",
-        "sku": "SKU-0105-XXL",
         "stock": 4
       }
     ],
@@ -9923,32 +9292,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0106-XS",
         "stock": 1
       },
       {
         "name": "S",
-        "sku": "SKU-0106-S",
         "stock": 6
       },
       {
         "name": "M",
-        "sku": "SKU-0106-M",
         "stock": 11
       },
       {
         "name": "L",
-        "sku": "SKU-0106-L",
         "stock": 16
       },
       {
         "name": "XL",
-        "sku": "SKU-0106-XL",
         "stock": 0
       },
       {
         "name": "XXL",
-        "sku": "SKU-0106-XXL",
         "stock": 5
       }
     ],
@@ -10017,32 +9380,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0107-XS",
         "stock": 2
       },
       {
         "name": "S",
-        "sku": "SKU-0107-S",
         "stock": 7
       },
       {
         "name": "M",
-        "sku": "SKU-0107-M",
         "stock": 12
       },
       {
         "name": "L",
-        "sku": "SKU-0107-L",
         "stock": 17
       },
       {
         "name": "XL",
-        "sku": "SKU-0107-XL",
         "stock": 1
       },
       {
         "name": "XXL",
-        "sku": "SKU-0107-XXL",
         "stock": 6
       }
     ],
@@ -10111,32 +9468,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0108-XS",
         "stock": 3
       },
       {
         "name": "S",
-        "sku": "SKU-0108-S",
         "stock": 8
       },
       {
         "name": "M",
-        "sku": "SKU-0108-M",
         "stock": 13
       },
       {
         "name": "L",
-        "sku": "SKU-0108-L",
         "stock": 18
       },
       {
         "name": "XL",
-        "sku": "SKU-0108-XL",
         "stock": 2
       },
       {
         "name": "XXL",
-        "sku": "SKU-0108-XXL",
         "stock": 7
       }
     ],
@@ -10205,32 +9556,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0109-XS",
         "stock": 4
       },
       {
         "name": "S",
-        "sku": "SKU-0109-S",
         "stock": 9
       },
       {
         "name": "M",
-        "sku": "SKU-0109-M",
         "stock": 14
       },
       {
         "name": "L",
-        "sku": "SKU-0109-L",
         "stock": 19
       },
       {
         "name": "XL",
-        "sku": "SKU-0109-XL",
         "stock": 3
       },
       {
         "name": "XXL",
-        "sku": "SKU-0109-XXL",
         "stock": 8
       }
     ],
@@ -10299,32 +9644,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0110-XS",
         "stock": 5
       },
       {
         "name": "S",
-        "sku": "SKU-0110-S",
         "stock": 10
       },
       {
         "name": "M",
-        "sku": "SKU-0110-M",
         "stock": 15
       },
       {
         "name": "L",
-        "sku": "SKU-0110-L",
         "stock": 20
       },
       {
         "name": "XL",
-        "sku": "SKU-0110-XL",
         "stock": 4
       },
       {
         "name": "XXL",
-        "sku": "SKU-0110-XXL",
         "stock": 9
       }
     ],
@@ -10392,32 +9731,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0111-XS",
         "stock": 6
       },
       {
         "name": "S",
-        "sku": "SKU-0111-S",
         "stock": 11
       },
       {
         "name": "M",
-        "sku": "SKU-0111-M",
         "stock": 16
       },
       {
         "name": "L",
-        "sku": "SKU-0111-L",
         "stock": 0
       },
       {
         "name": "XL",
-        "sku": "SKU-0111-XL",
         "stock": 5
       },
       {
         "name": "XXL",
-        "sku": "SKU-0111-XXL",
         "stock": 10
       }
     ],
@@ -10485,32 +9818,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0112-XS",
         "stock": 7
       },
       {
         "name": "S",
-        "sku": "SKU-0112-S",
         "stock": 12
       },
       {
         "name": "M",
-        "sku": "SKU-0112-M",
         "stock": 17
       },
       {
         "name": "L",
-        "sku": "SKU-0112-L",
         "stock": 1
       },
       {
         "name": "XL",
-        "sku": "SKU-0112-XL",
         "stock": 6
       },
       {
         "name": "XXL",
-        "sku": "SKU-0112-XXL",
         "stock": 11
       }
     ],
@@ -10579,32 +9906,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0113-XS",
         "stock": 8
       },
       {
         "name": "S",
-        "sku": "SKU-0113-S",
         "stock": 13
       },
       {
         "name": "M",
-        "sku": "SKU-0113-M",
         "stock": 18
       },
       {
         "name": "L",
-        "sku": "SKU-0113-L",
         "stock": 2
       },
       {
         "name": "XL",
-        "sku": "SKU-0113-XL",
         "stock": 7
       },
       {
         "name": "XXL",
-        "sku": "SKU-0113-XXL",
         "stock": 12
       }
     ],
@@ -10673,32 +9994,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0114-XS",
         "stock": 9
       },
       {
         "name": "S",
-        "sku": "SKU-0114-S",
         "stock": 14
       },
       {
         "name": "M",
-        "sku": "SKU-0114-M",
         "stock": 19
       },
       {
         "name": "L",
-        "sku": "SKU-0114-L",
         "stock": 3
       },
       {
         "name": "XL",
-        "sku": "SKU-0114-XL",
         "stock": 8
       },
       {
         "name": "XXL",
-        "sku": "SKU-0114-XXL",
         "stock": 13
       }
     ],
@@ -10767,32 +10082,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0115-XS",
         "stock": 10
       },
       {
         "name": "S",
-        "sku": "SKU-0115-S",
         "stock": 15
       },
       {
         "name": "M",
-        "sku": "SKU-0115-M",
         "stock": 20
       },
       {
         "name": "L",
-        "sku": "SKU-0115-L",
         "stock": 4
       },
       {
         "name": "XL",
-        "sku": "SKU-0115-XL",
         "stock": 9
       },
       {
         "name": "XXL",
-        "sku": "SKU-0115-XXL",
         "stock": 14
       }
     ],
@@ -10861,32 +10170,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0116-XS",
         "stock": 11
       },
       {
         "name": "S",
-        "sku": "SKU-0116-S",
         "stock": 16
       },
       {
         "name": "M",
-        "sku": "SKU-0116-M",
         "stock": 0
       },
       {
         "name": "L",
-        "sku": "SKU-0116-L",
         "stock": 5
       },
       {
         "name": "XL",
-        "sku": "SKU-0116-XL",
         "stock": 10
       },
       {
         "name": "XXL",
-        "sku": "SKU-0116-XXL",
         "stock": 15
       }
     ],
@@ -10955,32 +10258,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0117-XS",
         "stock": 12
       },
       {
         "name": "S",
-        "sku": "SKU-0117-S",
         "stock": 17
       },
       {
         "name": "M",
-        "sku": "SKU-0117-M",
         "stock": 1
       },
       {
         "name": "L",
-        "sku": "SKU-0117-L",
         "stock": 6
       },
       {
         "name": "XL",
-        "sku": "SKU-0117-XL",
         "stock": 11
       },
       {
         "name": "XXL",
-        "sku": "SKU-0117-XXL",
         "stock": 16
       }
     ],
@@ -11048,32 +10345,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0118-XS",
         "stock": 13
       },
       {
         "name": "S",
-        "sku": "SKU-0118-S",
         "stock": 18
       },
       {
         "name": "M",
-        "sku": "SKU-0118-M",
         "stock": 2
       },
       {
         "name": "L",
-        "sku": "SKU-0118-L",
         "stock": 7
       },
       {
         "name": "XL",
-        "sku": "SKU-0118-XL",
         "stock": 12
       },
       {
         "name": "XXL",
-        "sku": "SKU-0118-XXL",
         "stock": 17
       }
     ],
@@ -11141,32 +10432,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0119-XS",
         "stock": 14
       },
       {
         "name": "S",
-        "sku": "SKU-0119-S",
         "stock": 19
       },
       {
         "name": "M",
-        "sku": "SKU-0119-M",
         "stock": 3
       },
       {
         "name": "L",
-        "sku": "SKU-0119-L",
         "stock": 8
       },
       {
         "name": "XL",
-        "sku": "SKU-0119-XL",
         "stock": 13
       },
       {
         "name": "XXL",
-        "sku": "SKU-0119-XXL",
         "stock": 18
       }
     ],
@@ -11235,32 +10520,26 @@ export const Products: productItem[] = [
     "sizes": [
       {
         "name": "XS",
-        "sku": "SKU-0120-XS",
         "stock": 15
       },
       {
         "name": "S",
-        "sku": "SKU-0120-S",
         "stock": 20
       },
       {
         "name": "M",
-        "sku": "SKU-0120-M",
         "stock": 4
       },
       {
         "name": "L",
-        "sku": "SKU-0120-L",
         "stock": 9
       },
       {
         "name": "XL",
-        "sku": "SKU-0120-XL",
         "stock": 14
       },
       {
         "name": "XXL",
-        "sku": "SKU-0120-XXL",
         "stock": 19
       }
     ],

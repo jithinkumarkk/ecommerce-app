@@ -139,20 +139,7 @@ export default function ProductView({product}: ProductViewProps) {
                       className="peer sr-only"
                     />
 
-                    <span className="flex h-11 w-11 cursor-pointer items-center justify-center
-  rounded-full border border-gray-300
-
-  bg-[linear-gradient(black,black)] bg-left bg-no-repeat
-  bg-size-[0%_100%]
-  transition-[background-size,color] duration-300
-
-  peer-checked:bg-size-[100%_100%]
-  peer-checked:border-black peer-checked:text-white
-
-  peer-disabled:cursor-not-allowed
-  peer-disabled:bg-gray-100
-  peer-disabled:text-gray-400
-  peer-disabled:line-through">
+                    <span className="flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-gray-300 bg-[linear-gradient(black,black)] bg-left bg-no-repeat bg-size-[0%_100%] transition-[background-size,color] duration-300 peer-checked:bg-size-[100%_100%] peer-checked:border-black peer-checked:text-white peer-disabled:cursor-not-allowed peer-disabled:bg-gray-100 peer-disabled:text-gray-400 peer-disabled:line-through">
                       {size.name}
                     </span>
                   </label>

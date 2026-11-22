@@ -5,7 +5,7 @@ export default function StoreLayout({ children,}: { children: React.ReactNode; }
     <>
       <Header key="Header" />
       <main>{children}</main>
-      <CartDrawer  key="CartDrawer"/>
+      <CartDrawer  key="CartDrawer"/> 
     </>
   );
 }

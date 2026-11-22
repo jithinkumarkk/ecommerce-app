@@ -3,7 +3,7 @@ import { Suspense } from "react";
 export default function CartPage() {
     return (
       <Suspense fallback={<div>Loading product...</div>}>
-        <CartDrawer/>
+        <CartDrawer key="CartDrawer"/>
       </Suspense>
     );
   }
