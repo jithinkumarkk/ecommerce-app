@@ -6,12 +6,14 @@ type ProductGalleryProps = {
   productId: number;
   images: string[];
   name: string;
+  transitionName:string;
 };
 
 export default function ProductGallery({
   productId,
   images,
   name,
+  transitionName
 }: ProductGalleryProps) {
   const [selectedImage, setSelectedImage] = useState(0);
 
@@ -39,7 +41,7 @@ export default function ProductGallery({
 
       {/* Main image */}
       <div className="min-w-0 flex-1 border border-gray-300">
-        <ViewTransition name={`product-${productId}`}>
+        <ViewTransition name={transitionName} >
           <img
             id="product-image"
             src={images[selectedImage]}

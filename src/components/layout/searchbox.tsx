@@ -1,9 +1,9 @@
 import React from "react";
 interface SearchBoxProps {
   className?: string;
-  children?: React.ReactNode;
+  children?: React.ReactNode; 
 }
-export function SearchBox({ className = "", children }: SearchBoxProps) {
+export function SearchBox({ className = "",children }: SearchBoxProps) {
   return (
     <div className={`relative search-box ${className}`}>
       <svg
@@ -21,8 +21,9 @@ export function SearchBox({ className = "", children }: SearchBoxProps) {
       </svg>
       <input
         type="Search"
-        className="border-solid border w-full p-1.5 outline-0 border-gray-300 bg-gray-100 focus:bg-white  focus:border-gray-500 rounded-xs pl-10"
+        className={'border-solid border w-full p-1.5 outline-0 border-gray-300 bg-gray-100 focus:bg-white  focus:border-gray-500 rounded-xs pl-10 ' }
       />
+      
     </div>
   );
 }

@@ -12,13 +12,14 @@ import { QuantityInput } from "./buttons/QuantityInput";
 import type { cartItem } from "@/data/cartItem"; 
 import { hideTooltip } from "../ui/ToolTip";
 import { Price } from "../ui/Price";
+import SizeSelector from "./buttons/SizeSelector";
  
 type ProductViewProps = {
   product: productItem;
+  transitionName: string;
 };
 
-export default function ProductView({product}: ProductViewProps) {
-
+export default function ProductView({product,transitionName}: ProductViewProps) { 
   // Find breadcrumb categories from existing MegaMenu
   const departmentPath = "/" + product.categoryPath.split("/")[1];
   const department     = navBarMenus.find((menu) => "/" + menu.menu_Name.toLowerCase() === departmentPath);
@@ -72,6 +73,7 @@ export default function ProductView({product}: ProductViewProps) {
             productId={product.id}
             images={product.images.length ? product.images : [product.image]}
             name={product.name}
+            transitionName={transitionName}
           />
         </div>
 
@@ -121,33 +123,18 @@ export default function ProductView({product}: ProductViewProps) {
           </div>
 
           {/* Size Selection */}
-          <div className="border-t border-gray-200 pt-4">
-            <h3 className="mb-3 font-semibold">
-              Select Size
-            </h3>
-
+          <div className="border-t border-gray-200 pt-4"> 
             <div className="flex flex-wrap gap-3 justify-between"  > {/* Event Delegation - attaching one event handler to the parent container instead of attaching a handler to every child element. */}
-              <div className="flex flex-wrap gap-3 p-1" id="product-size"  onChange={(e) => { setProductSize((e.target as HTMLInputElement).value); hideTooltip("product-size");  }}>
-                 
-                {product.sizes.map((size) => (
-                  <label key={size.name}>
-                    <input
-                      type="radio"
-                      name="product-size"
-                      value={size.name}
-                      disabled={size.stock === 0}
-                      className="peer sr-only"
-                    />
-
-                    <span className="flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-gray-300 bg-[linear-gradient(black,black)] bg-left bg-no-repeat bg-size-[0%_100%] transition-[background-size,color] duration-300 peer-checked:bg-size-[100%_100%] peer-checked:border-black peer-checked:text-white peer-disabled:cursor-not-allowed peer-disabled:bg-gray-100 peer-disabled:text-gray-400 peer-disabled:line-through">
-                      {size.name}
-                    </span>
-                  </label>
-                ))}  
-                
+              
+              <div className="flex flex-col gap-1">
+                <h3 className="mb-3 font-semibold">Select Size</h3>
+                <SizeSelector id="product-size" sizes={product.sizes} onChange={(e) => { setProductSize((e.target as HTMLInputElement).value);  hideTooltip("product-size");}} />
               </div>
               
-              <QuantityInput  id="product-quantity" quantity={productQuantity} setProductQuantity={setProductQuantity} />
+              <div className="flex flex-col gap-1">
+               <h3 className="mb-3 font-semibold">Quantity</h3>
+                <QuantityInput  id="product-quantity" quantity={productQuantity} setProductQuantity={setProductQuantity} />
+              </div>
             </div>
           </div>
 

@@ -1,5 +1,6 @@
 
 import type { menu,SubMenu } from "@/data/menu";
+import { useRouter } from "next/navigation";
 
 type menuProps = {
     menuItems: menu[];
@@ -46,25 +47,20 @@ function RenderSubMenu({ subMenus = [] }: subMenuProps) {
       (subMenu.items?.length ?? 0) + 2;
   });
 
+  const router = useRouter();
   return (
     <>
       {columns.map((column, index) => (
-        <li
-          key={index}
-          className="w-[220px] shrink-0 p-4 odd:bg-white even:bg-gray-50"
-        >
+        <li key={index}  className="w-55 shrink-0 p-4 odd:bg-white even:bg-gray-50" >
           {column.menus.map((subMenu) => (
             <div key={subMenu.subMenu_Id} className="mb-4">
-              <h3 className="mb-2 text-sm font-semibold text-rose-800">
+              <h3 className="mb-2 text-sm font-semibold text-rose-800" onClick={()=>{ if (subMenu.subMenu_Path) router.push(subMenu.subMenu_Path); }} >
                 {subMenu.subMenu_Name}
               </h3>
 
               <ul className="space-y-1">
                 {subMenu.items?.map((item) => (
-                  <li
-                    key={item.item_Id}
-                    className="cursor-pointer text-sm text-gray-600 hover:font-semibold hover:text-black"
-                  >
+                  <li key={item.item_Id} onClick={()=>{ if (item.item_Path) router.push(item.item_Path); }} className="cursor-pointer text-sm text-gray-600 hover:font-semibold hover:text-black">
                     {item.item_Name}
                   </li>
                 ))}

@@ -2,8 +2,7 @@
 
 import AppIcon from "@/components/ui/AppIcon";
 import { animateFlyToTarget } from "@/utils/flyAnimations";
-import { useState } from "react"; 
-import type { productItem } from "@/data/products";
+import { useState } from "react";  
 import { showTooltip } from "@/components/ui/ToolTip";
 import { getStorage, setStorage } from "@/utils/storage";
 import type { cartItem } from "@/data/cartItem";

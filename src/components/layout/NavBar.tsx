@@ -18,7 +18,7 @@ export default function NavBar() {
         <MegaMenu menuItems={navBarMenuItems} />
         <SearchBox className="flex-1 w-full"/>
         <span id="cart-account"className={iconAnimation}> <AppIcon name="boxicons:user" /><small>Account</small></span> 
-        <span id="cart-wish" className={iconAnimation} > <AppIcon name="lucide:heart" /> <ShoppingCount type="wishlist" /> <small>Wishlist</small></span>
+        <span id="cart-wish" className={iconAnimation} onClick={() => { window.dispatchEvent(new Event("cart-open")); }}> <AppIcon name="lucide:heart" /> <ShoppingCount type="wishlist" /> <small>Wishlist</small></span>
         <span id="cart-icon" className={iconAnimation} onClick={() => { window.dispatchEvent(new Event("cart-open")); }}> <AppIcon name="lucide:shopping-bag" /> <ShoppingCount  type="cart" /> <small>cart</small> </span>
       </div>
     </div>

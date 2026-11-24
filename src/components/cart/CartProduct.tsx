@@ -1,4 +1,4 @@
-import { productItem } from "@/data/products"
+import type { productItem } from "@/data/products"
 import AppIcon from "../ui/AppIcon";
 import { Price } from "../ui/Price";
 import { cartItem } from "@/data/cartItem";
