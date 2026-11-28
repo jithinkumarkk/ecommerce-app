@@ -1,5 +1,3 @@
-import productsData from "./products.json";
-
 export type productItem = {
   id: number;
   name: string;
@@ -9,7 +7,17 @@ export type productItem = {
 
   originalPrice: number;
   discount: number;
-  categoryPath: string;
+  department_name: string;
+  departmentslug: string;
+
+  category_name: string;
+  categoryslug: string;
+  categorypath: string;
+  category_url_path:string;
+  
+  category_parent_name:string;
+  category_parent_url_path:string;
+
   images: string[];
 
   rating: number;
@@ -57,11 +65,7 @@ export type productItem = {
 
   brandInformation: {
     description: string;
-  };
+  };/* 
 
-  sourceUrl: string;
+  sourceUrl: string; */
 };
-if (!Array.isArray(productsData)) {
-  throw new Error("products.json must be an array");
-}
-export const Products: productItem[] = productsData;

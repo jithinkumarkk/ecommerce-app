@@ -1,9 +1,9 @@
-import DeliveryAddress from "@/components/checkout/DeliveryAddress";
-import { OrderSummary } from "@/components/checkout/OrderSummary";
-import PaymentMethod from "@/components/checkout/PaymentMethod";
-import { Accordion } from "@/components/ui/Accordion";
-import AppIcon from "@/components/ui/AppIcon";
-import { Price } from "@/components/ui/Price";
+import DeliveryAddress from "@/Features/checkout/components/DeliveryAddress";
+import { OrderSummary } from "@/Features/checkout/components/OrderSummary";
+import PaymentMethod from "@/Features/checkout/components/PaymentMethod";
+import { Accordion } from "@/shared/components/Accordion";
+import AppIcon from "@/shared/components/AppIcon";
+import { Price } from "@/shared/components/Price";
 
 export default function CheckoutPage() {
   return (

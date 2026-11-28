@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import ProductGrid from "@/components/product/ProductGrid";
+import ProductGrid from "@/Features/product/components/ProductGrid";
 
 type PageProps = {
   params: Promise<{
@@ -27,7 +27,7 @@ async function CategoryProducts({ params }: PageProps) {
         {title}
       </h1>
 
-      <ProductGrid categoryPath={path} />
+      <ProductGrid urlPath={path} />
     </section>
   );
 }

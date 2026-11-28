@@ -1,32 +1,34 @@
+
+import { connection } from "next/server";
 import { Suspense } from "react";
-import { Products } from "@/data/products";
+import { fetchProducts } from "@/infrastructure/categoryActions";
 import { notFound } from "next/navigation";
-import ProductView from "@/components/product/ProductView";
+import ProductView from "@/Features/product/components/ProductView";
+
 type ProductPageProps = {
   params: Promise<{ id: string }>;
-  searchParams: Promise<{ vt?: string }>;
 };
 
-// Read the dynamic product ID
-async function ProductDetails({ params,searchParams }: ProductPageProps) {
+async function ProductDetails({ params }: ProductPageProps) {
+  await connection();
   const { id } = await params;
-  const { vt } = await searchParams;
-  const product = Products.find(
-    (item) => item.id === Number(id)
-  );
+  const productId = Number(id);
+  if (!Number.isInteger(productId) || productId <= 0) {
+    notFound();
+  }
+  const products = await fetchProducts({ product_id: productId });
 
+  const product = products[0];
   if (!product) {
     notFound();
   }
-
-  return <ProductView product={product} transitionName={ typeof vt === "string" ? vt : `product-${product.id}`}/>;
+  return <ProductView product={product} />;
 }
 
-// Main page
-export default function ProductPage({ params,searchParams, }: ProductPageProps) {
+export default function ProductPage(props: ProductPageProps) {
   return (
     <Suspense fallback={<div>Loading product...</div>}>
-      <ProductDetails params={params} searchParams={searchParams}  />
+      <ProductDetails {...props} />
     </Suspense>
   );
 }

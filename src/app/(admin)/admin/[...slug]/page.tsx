@@ -1,8 +1,11 @@
 
+import { connection } from "next/server";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
-import { getAdminMenus } from "@/lib/queries";
-import MenuManagement from "@/components/admin/pages/MenuManagement";
+import { fetchProducts,fetchDepartments, fetchAdminMenus } from "@/infrastructure/categoryActions"; 
+import PageShell from "@/Features/admin/components/PageShell";
+import DepartmentList from "@/Features/admin/components/DepartmentList";  
+import ProductListAdmin from "@/Features/catalog/components/ProductList";  
 
 type PageProps = {
   params: Promise<{
@@ -12,6 +15,7 @@ type PageProps = {
 
 // Parent component: does not await params
 export default function AdminDynamicPage({ params }: PageProps) {
+  
   return (
     <Suspense
       fallback={
@@ -27,42 +31,80 @@ export default function AdminDynamicPage({ params }: PageProps) {
 
 // Child component: runtime data stays inside Suspense
 async function AdminPageContent({ params }: PageProps) {
+  await connection();
   const { slug } = await params;
   const currentPath = `/admin/${slug.join("/")}`;
-  const adminMenus = await getAdminMenus();
+  const adminMenus = await fetchAdminMenus();
   const menu = adminMenus.find(
     (item) => item.menu_path === currentPath
   );
 
   if (!menu ) { notFound(); }
-  const pageTitle = menu?.menu_name;
+  /* const pageTitle = menu?.menu_name;
   
   const pages: Record<string, React.ReactNode> = {
-    "/admin/menus": <MenuManagement />
+    "/admin/menus": <MenuManagement />,
+    "/admin/products":<ProductManagement/>
   };
   const pageContent = pages[currentPath];
   if (pageContent) {
     return pageContent;
+  } */
+
+  let title: string;
+  let subTitle: string;
+  let content: React.ReactNode;
+
+  switch (currentPath) {
+    case "/admin/menus":
+      const customerMenus = await fetchDepartments();
+      title = "Catalog";
+      subTitle = "Manage departments, categories and subcategories";
+      content = (
+          <DepartmentList customerMenus={customerMenus} />
+      );
+      break;
+
+  case "/admin/products": 
+      const ProductsData = await fetchProducts();
+      console.log('ProductsData'+JSON.stringify(ProductsData));
+      title = "Products";
+      subTitle = "Manage your products";
+      content = <ProductListAdmin Products={ProductsData} department="men" pageSize={10}/>;
+      break;
+
+  case "/admin/orders":
+      title = "Orders";
+      subTitle = "Manage customer orders";
+      content = <></>;
+      break;
+
+  case "/admin/customers":
+      title = "Customers";
+      subTitle = "Manage customers";
+      content = <></>;
+      break;
+  case "/admin/marketing":
+        title = "Marketing";
+        subTitle = "Manage marketing";
+        content = <></>;
+        break;   
+  case "/admin/reports":
+        title = "Marketing";
+        subTitle = "Manage marketing";
+        content = <></>;
+        break;   
+  case "/admin/settings":
+        title = "Settings";
+        subTitle = "Profile settings";
+        content = <></>;
+        break;     
+  default:
+      notFound();
   }
   return (
-    <div className="h-full">
-      <h1 className="text-2xl font-bold">
-        {pageTitle}
-      </h1>
-     
-      <div className="h-99 flex flex-col items-center justify-center text-center">
-        <p className="text-xl font-semibold uppercase tracking-wide">404 Error</p>
-        <h1 className="mt-2 text-xl font-bold tracking-tight text-gray-900 sm:text-5xl">Page not available</h1>
-        <p className="mt-4 text-base text-gray-600">Sorry, the resource or page you are looking for doesn't exist or is currently unavailable.</p>
-        <div className="mt-6">
-          <a href="/admin" className="inline-flex items-center rounded-md bg-black px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-gray-600 text-white!">
-            Go back home
-          </a>
-        </div>
-      </div>
-
-    </div>
-
-    
+      <PageShell title={title} subTitle={subTitle}>
+      {content}
+    </PageShell>
   );
 }
