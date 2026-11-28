@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { getStorage } from "@/utils/storage";
+import { getStorage } from "@/shared/utils/storage";
 
 type ShoppingCountProps = {
   type: "cart" | "wishlist";

@@ -1,4 +1,4 @@
-import { getStorage } from "@/utils/storage";
+import { getStorage } from "@/shared/utils/storage";
 import type { cartItem } from "@/data/cartItem";
  
 

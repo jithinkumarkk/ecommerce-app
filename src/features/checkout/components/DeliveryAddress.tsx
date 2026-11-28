@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState, type SubmitEvent } from "react";
-import { getStorage, setStorage } from "@/utils/storage";
+import { getStorage, setStorage } from "@/shared/utils/storage";
 
 type Address = {
   id: string;
