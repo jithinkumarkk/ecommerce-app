@@ -1,7 +1,7 @@
 
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
-import ProductGrid from "@/Features/product/components/ProductGrid"; 
+import ProductGrid from "@/features/product/components/ProductGrid"; 
 import { fetchDepartments } from "@/infrastructure/categoryActions";
 type PageProps = {
   params: Promise<{

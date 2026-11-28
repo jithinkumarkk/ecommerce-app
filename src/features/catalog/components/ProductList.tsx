@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import ProductCard from "@/Features/product/components/ProductCard";
+import ProductCard from "@/features/product/components/ProductCard";
 import type { productItem } from "@/data/products"; 
 
 export type ProductGridProps = {

@@ -1,4 +1,4 @@
-import { HomePageRenderer } from "@/Features/home/components/HomePageRenderer"; 
+import { HomePageRenderer } from "@/features/home/components/HomePageRenderer"; 
 export default function Home() {
   return (
     <> 

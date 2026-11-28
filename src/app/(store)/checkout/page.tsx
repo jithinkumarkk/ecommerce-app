@@ -1,6 +1,6 @@
-import DeliveryAddress from "@/Features/checkout/components/DeliveryAddress";
-import { OrderSummary } from "@/Features/checkout/components/OrderSummary";
-import PaymentMethod from "@/Features/checkout/components/PaymentMethod";
+import DeliveryAddress from "@/features/checkout/components/DeliveryAddress";
+import { OrderSummary } from "@/features/checkout/components/OrderSummary";
+import PaymentMethod from "@/features/checkout/components/PaymentMethod";
 import { Accordion } from "@/shared/components/Accordion";
 import AppIcon from "@/shared/components/AppIcon";
 import { Price } from "@/shared/components/Price";

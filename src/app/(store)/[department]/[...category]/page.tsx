@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import ProductGrid from "@/Features/product/components/ProductGrid";
+import ProductGrid from "@/features/product/components/ProductGrid";
 
 type PageProps = {
   params: Promise<{

@@ -1,6 +1,6 @@
-import { Logo } from "@/Features/navigation/components/logo";
+import { Logo } from "@/features/navigation/components/logo";
 import Link from "next/link";  
-import AdminMenus from "@/Features/admin/components/AdminMenus";
+import AdminMenus from "@/features/admin/components/AdminMenus";
 import { Suspense } from "react";
 import { fetchAdminMenus } from "@/infrastructure/categoryActions";
 export default async function AdminLayout({children}:{children: React.ReactNode}){

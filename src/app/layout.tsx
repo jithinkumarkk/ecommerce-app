@@ -9,8 +9,8 @@ const nunitoSans = Nunito_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Male Fashion",
-  description: "Male-Fashion | Template",
+  title: "Fashion",
+  description: "Fashion | Template",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

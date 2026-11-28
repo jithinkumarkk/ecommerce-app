@@ -3,9 +3,9 @@ import { connection } from "next/server";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { fetchProducts,fetchDepartments, fetchAdminMenus } from "@/infrastructure/categoryActions"; 
-import PageShell from "@/Features/admin/components/PageShell";
-import DepartmentList from "@/Features/admin/components/DepartmentList";  
-import ProductListAdmin from "@/Features/catalog/components/ProductList";  
+import PageShell from "@/features/admin/components/PageShell";
+import DepartmentList from "@/features/admin/components/DepartmentList";  
+import ProductListAdmin from "@/features/catalog/components/ProductList";  
 
 type PageProps = {
   params: Promise<{

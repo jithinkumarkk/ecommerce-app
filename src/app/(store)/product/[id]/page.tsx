@@ -3,7 +3,7 @@ import { connection } from "next/server";
 import { Suspense } from "react";
 import { fetchProducts } from "@/infrastructure/categoryActions";
 import { notFound } from "next/navigation";
-import ProductView from "@/Features/product/components/ProductView";
+import ProductView from "@/features/product/components/ProductView";
 
 type ProductPageProps = {
   params: Promise<{ id: string }>;

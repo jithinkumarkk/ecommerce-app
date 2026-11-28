@@ -1,4 +1,4 @@
-import { CartDrawer } from "@/Features/cart/components/CartDrawer";
+import { CartDrawer } from "@/features/cart/components/CartDrawer";
 import { Suspense } from "react";
 export default function WishlistPage() {
     return (

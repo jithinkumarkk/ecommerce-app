@@ -1,5 +1,5 @@
 import { fetchCategories,createCategory,updateCategory, removeCategory  } from "@/infrastructure/categoryActions";
-import { SearchBox } from "@/Features/navigation/components/SearchBox";
+import { SearchBox } from "@/features/navigation/components/SearchBox";
 import AppIcon from "@/shared/components/AppIcon";
 import { Categories, Departments } from "@/infrastructure/queries";
 import { useEffect, useState, useTransition } from "react";
