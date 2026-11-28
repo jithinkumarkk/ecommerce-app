@@ -1,4 +1,4 @@
-import { WidgetRegistry } from "@/shared/widgets/WidgetRegistry";
+import { WidgetRegistry } from "@/shared/components/widgets/WidgetRegistry";
 import type { productItem } from "@/data/products";
 
 type WidgetProps =

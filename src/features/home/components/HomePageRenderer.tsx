@@ -1,4 +1,4 @@
-import WidgetRenderer from "@/shared/widgets/WidgetRenderer"; 
+import WidgetRenderer from "@/shared/components/widgets/WidgetRenderer"; 
 export function HomePageRenderer(){
     return(
         <>
