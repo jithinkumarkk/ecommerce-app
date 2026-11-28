@@ -1,5 +1,5 @@
 "use client"
-import { useCurrencyStore } from "@/store/currencyStore"
+import { useCurrencyStore } from "@/shared/utils/currencyStore"
 
 export function Price({amount}: {amount:number}){
     const currency =useCurrencyStore((state)=>state.currency)

@@ -1,4 +1,4 @@
-import { useCurrencyStore } from "@/store/currencyStore";
+import { useCurrencyStore } from "@/shared/utils/currencyStore";
 import { useMenu } from "@/providers/MenuContext";
 import { useState } from "react";
 export function Topbar() {
