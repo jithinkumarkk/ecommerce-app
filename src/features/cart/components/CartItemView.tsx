@@ -1,4 +1,4 @@
-import { cartItem } from "@/data/cartItem";
+import { cartItem } from "@/types/cartItem";
 import { Price } from "../../../shared/components/Price";
 
 type CartItemProps = {

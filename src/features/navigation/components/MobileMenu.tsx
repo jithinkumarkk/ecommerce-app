@@ -2,7 +2,7 @@
 "use client";
 
 import Link from "next/link";
-import type { menu } from "@/data/menu";
+import type { menu } from "@/types/menu";
 
 type MobileMenuProps = {
   menuItems: menu[];

@@ -1,12 +1,12 @@
 "use client";
 
-import type { productItem } from "@/data/products"; 
+import type { productItem } from "@/types/products"; 
 import AppIcon from "@/shared/components/AppIcon"; 
 import { WishList } from "./ui/WishList";
 import { AddTocart } from "./ui/AddtoCart";
 import { useState } from "react";
 import { QuantityInput } from "./ui/QuantityInput";
-import type { cartItem } from "@/data/cartItem"; 
+import type { cartItem } from "@/types/cartItem"; 
 import { hideTooltip } from "../../../shared/components/ToolTip";
 import { Price } from "../../../shared/components/Price";
 import SizeSelector from "./ui/SizeSelector";

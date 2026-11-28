@@ -1,7 +1,7 @@
 "use client";
 
 import type { ChangeEventHandler } from "react";
-import type { productItem } from "@/data/products";
+import type { productItem } from "@/types/products";
 
 type SizeSelectorProps = {
   id: string;

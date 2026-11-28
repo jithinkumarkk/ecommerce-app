@@ -1,7 +1,7 @@
-import type { productItem } from "@/data/products"
+import type { productItem } from "@/types/products"
 import AppIcon from "../../../shared/components/AppIcon";
 import { Price } from "../../../shared/components/Price";
-import { cartItem } from "@/data/cartItem";
+import { cartItem } from "@/types/cartItem";
  
 type CartItemProps = {
   item: cartItem;

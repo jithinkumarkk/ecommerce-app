@@ -1,4 +1,4 @@
-import { productItem } from "@/data/products";
+import { productItem } from "@/types/products";
 import { dbConnection } from "./db";
 import { cacheLife, cacheTag } from "next/cache";
 

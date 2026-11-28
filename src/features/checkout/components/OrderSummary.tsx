@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react"; 
 import { getSavedCartItems } from "@/shared/utils/getSavedShoppingItems";
 import { CartProduct } from "../../cart/components/CartProduct"; 
-import type { cartItem } from "@/data/cartItem";
+import type { cartItem } from "@/types/cartItem";
 import CartItemCard from "../../cart/components/CartItemView";
 
 export function OrderSummary(){

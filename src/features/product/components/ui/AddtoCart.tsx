@@ -4,7 +4,7 @@ import AppIcon from "@/shared/components/AppIcon";
 import { animateFlyToTarget } from "@/shared/utils/flyAnimations"; 
 import { getStorage, setStorage } from "@/shared/utils/storage";  
 import { showTooltip } from "@/shared/components/ToolTip"; 
-import type { cartItem } from "@/data/cartItem";
+import type { cartItem } from "@/types/cartItem";
 /* combine productItem and the additional cart properties into a single cartItem type 
    using the TypeScript intersection operator (&). */
   

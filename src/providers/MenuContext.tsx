@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useContext, type ReactNode } from "react";
-import { navBarMenus, topBarMenus  } from "@/data/menu";
+import { navBarMenus, topBarMenus  } from "@/types/menu";
 
 const MenuContext = createContext({ navBarMenuItems: navBarMenus,topBarMenuItems:topBarMenus });
 

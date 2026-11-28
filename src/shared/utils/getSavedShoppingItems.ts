@@ -1,5 +1,5 @@
 import { getStorage } from "@/shared/utils/storage";
-import type { cartItem } from "@/data/cartItem";
+import type { cartItem } from "@/types/cartItem";
  
 
 // Get Cart Items

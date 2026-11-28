@@ -1,6 +1,6 @@
 import Link from "next/link"
  
-import type { productItem } from "@/data/products"
+import type { productItem } from "@/types/products"
 import { Price } from "@/shared/components/Price"
 
 type ProductCardProps={

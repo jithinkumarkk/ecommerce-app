@@ -6,7 +6,7 @@ import { CartProduct } from "./CartProduct";
 import { EmptyCart } from "./EmptyCart";
 import { Price } from "@/shared/components/Price";
 import { useRouter } from "next/navigation";
-import type { cartItem } from "@/data/cartItem";
+import type { cartItem } from "@/types/cartItem";
 import { getSavedCartItems } from "@/shared/utils/getSavedShoppingItems";
 import Drawer from "../../../shared/components/Drawer";
 
