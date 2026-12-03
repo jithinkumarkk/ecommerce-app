@@ -26,8 +26,8 @@ export default function DeliveryAddress() {
   const [form, setForm] = useState(emptyAddress);
   
   return(
-    <section className="w-1/2">
-        <div className="grid grid-cols-2 gap-4 text-sm">
+    <section className="w-fit">
+        <div className="grid grid-cols-1 gap-4 text-sm">
             <input required placeholder="Full Name" value={form.name} className="col-span-1 rounded border p-2 border-gray-300" />
             <input required type="tel" inputMode="numeric" pattern="[0-9]{10}" maxLength={10} placeholder="Mobile Number" value={form.phone} className="col-span-1 rounded border p-2 border-gray-300" />
             <textarea required placeholder="House No, Street, Area" value={form.address} className="col-span-2 w-full rounded border p-2 border-gray-300" />

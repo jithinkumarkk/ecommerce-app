@@ -1,5 +1,5 @@
 
-import type { menu,SubMenu } from "@/types/menu";
+import type { menu,SubMenu } from "@/features/navigation/types/menu";
 import { useRouter } from "next/navigation";
 
 type menuProps = {

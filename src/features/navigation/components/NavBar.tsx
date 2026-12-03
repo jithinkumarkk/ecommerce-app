@@ -4,7 +4,7 @@ import { SearchBox } from "./SearchBox";
 import { Logo } from "./logo";
 import AppIcon from "../../../shared/components/AppIcon";
 import ShoppingCount from "@/shared/components/ShoppingCount"; 
-import { useMenu } from "@/providers/MenuContext";
+import { useMenu } from "@/features/navigation/providers/MenuContext";
 import Link from "next/link";
 import { useState } from "react";
  

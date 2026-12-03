@@ -21,6 +21,22 @@ export type menu = { /* firstmenu */
   subMenu?: SubMenu[];
 };
 
+
+export interface AdminMenus {
+  menu_id	:number;	
+  menu_name:string;	
+  menu_icon:string;
+  menu_path:string;
+  display_order:number;
+  has_submenu:string;
+  is_active:string;
+}
+export interface currency { 
+  currency_id: number;
+  currency_name: string;
+};
+
+/* 
 export const navBarMenus: menu[] = [
   // ================= MEN =================
   {
@@ -520,3 +536,4 @@ export const topBarMenus: menu[] = [
   },
 
 ]
+ */

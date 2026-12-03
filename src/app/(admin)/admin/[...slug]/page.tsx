@@ -67,7 +67,7 @@ async function AdminPageContent({ params }: PageProps) {
 
   case "/admin/products": 
       const ProductsData = await fetchProducts();
-      console.log('ProductsData'+JSON.stringify(ProductsData));
+      //console.log('ProductsData'+JSON.stringify(ProductsData));
       title = "Products";
       subTitle = "Manage your products";
       content = <ProductListAdmin Products={ProductsData} department="men" pageSize={10}/>;

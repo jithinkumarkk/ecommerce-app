@@ -24,7 +24,8 @@ export default function Drawer({title,  dialogRef,children, footer}:drawerProps)
                
                 {/* header */}
                 <div className="flex shrink-0 items-center justify-between border-b border-gray-200 p-5">
-                    <h2 id="cart-drawer-title" className="text-xl font-semibold"> {title} </h2>
+                    <h2 id="cart-drawer-title" className="text-xl font-semibold relative flex flex-row" dangerouslySetInnerHTML={{ __html: title }}></h2>
+                    
                     <button type="button"  className="cursor-pointer" aria-label="Close shopping bag" onClick={closeDrawer}> <AppIcon name="lucide:x" /></button>
                 </div>
 

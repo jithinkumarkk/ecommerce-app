@@ -1,7 +1,21 @@
 "use server";
 import "server-only";
-import { getDepartmentsQuery,getAllCategoriesQuery,insertCategoryQuery,updateCategoryQuery,deleteCategoryQuery, ProductsQuery, getAdminMenusQuery } from "./queries";
+import { getDepartmentsQuery,getAllCategoriesQuery,insertCategoryQuery,updateCategoryQuery,deleteCategoryQuery, ProductsQuery, getAdminMenusQuery, getAllTopMenuQuery, getCurrenciesQuery } from "./queries";
 
+
+export async function fetchCurrencies() {
+    return await getCurrenciesQuery(); 
+  }
+
+export async function fetchTopBarMenus() {
+  const result =  await getAllTopMenuQuery();
+    return result.map((item) => ({
+        menu_Id: item.menu_Id,
+        menu_Name: item.menu_Name,
+        menu_HasSubmenu: false,
+        subMenu: [],
+      }));
+}
 
 export async function fetchAdminMenus() {
     return await getAdminMenusQuery();

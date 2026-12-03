@@ -51,9 +51,11 @@ export function CartDrawer() {
   const subtotal = cart.reduce( (total, item) => total + item.product.price * item.quantity, 0 );
 
   return (
-    <Drawer dialogRef={dialogRef}  title={`Shopping Bag ${itemsCount}`}
+    <Drawer dialogRef={dialogRef}  title={`Shopping Bag <span class="m-1.5 flex min-w-5 h-5 items-center justify-center rounded-full bg-gray-800 p-2 text-xs text-white">${itemsCount}</span>`}
+
+    
     footer={!error && cart.length > 0 ? (closeDrawer) => (
-      <div className="flex shrink-0 flex-col gap-4 border-t border-gray-200 p-5">
+      <div className="flex shrink-0 flex-col gap-4 border-0 border-gray-200 p-5">
         <div className="flex items-center justify-between">
           <span className="font-semibold">Subtotal</span>
           <span className="text-xl font-semibold">

@@ -1,26 +1,19 @@
 import { productItem } from "@/types/products";
 import { dbConnection } from "./db";
 import { cacheLife, cacheTag } from "next/cache";
+import { menu,AdminMenus,currency } from "@/features/navigation/types/menu";
 
 /* both interface and type are used to define the structure of objects, but they differ in flexibility and usage. 
 While interface is extendable and primarily for object shapes, type is more versatile, allowing unions, intersections, and more complex type definitions */
 
-export interface AdminMenus {
-    menu_id	:number;	
-    menu_name:string;	
-    menu_icon:string;
-    menu_path:string;
-    display_order:number;
-    has_submenu:string;
-    is_active:string;
-}
+
 export interface Departments {
     id	:number;	
     name:string;	
     slug:string;
-}
-
-export interface Categories {
+  }
+  
+  export interface Categories {
     id:number; 	
     department_id:number;	
     parent_id:number;	
@@ -30,9 +23,9 @@ export interface Categories {
     is_group:boolean;	
     created_at:string;
     is_active:boolean;
-}
-
-type ProductFilters = {
+  }
+  
+  export interface ProductFilters {
     search?: string;
     category_id?: number;
     brand_id?: number;
@@ -40,8 +33,9 @@ type ProductFilters = {
     max_price?: number;
     limit?: number;
     offset?: number;
-};
+  };
 
+ 
 export async function ProductsQuery(
     
     limit: number = 20,
@@ -276,9 +270,10 @@ export async function getDepartmentsQuery(): Promise<Departments[]> {
 export async function getAllCategoriesQuery(
     departmentId: number
 ): Promise<Categories[]> {
+    "use cache";
     const result = await dbConnection.query(
         `SELECT id, department_id, parent_id, name,
-                slug, path, is_group, created_at
+                slug, url_path, is_group, created_at
          FROM categories
          WHERE department_id = $1
          ORDER BY id`,
@@ -287,6 +282,21 @@ export async function getAllCategoriesQuery(
 
     return result.rows;
 }
+
+export async function getAllTopMenuQuery(): Promise<menu[]> {
+    "use cache";
+    const result = await dbConnection.query( `SELECT id AS "menu_Id",
+    top_menu_name AS "menu_Name" FROM top_bar_menus where is_active=TRUE ORDER BY id`);
+    return result.rows;
+}
+export async function getCurrenciesQuery(): Promise<currency[]> {
+    'use cache';
+    const result = await dbConnection.query('select currency_id,currency_name from currency where is_active= true');
+    return result.rows;
+}
+
+
+
 export async function insertCategoryQuery(
     departmentId: number,
     data: FormData
